@@ -1,4 +1,8 @@
 # Name -To do 
+* StudyMate
+* StudyMaster 
+* DHBWPlan 
+
 **Autor:** Sonia Sinaci
 
 **Version:** 1.0.0
