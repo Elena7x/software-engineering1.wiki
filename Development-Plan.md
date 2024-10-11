@@ -1,40 +1,40 @@
 # Name -To do 
 ### Autor: Sonia Sinaci
 ### Version: 1.0.0
-###Prüfer: Elena Schwarzbach, Jonas Preusch, Elias Schnick, Tom Schwindl
-###Change log:  
-###Distribution List: Elena Schwarzbach, Jonas Preusch, Elias Schnick, Tom Schwindl, Sonia Sinaci
+### Prüfer: Elena Schwarzbach, Jonas Preusch, Elias Schnick, Tom Schwindl
+### Change log:  
+### Distribution List: Elena Schwarzbach, Jonas Preusch, Elias Schnick, Tom Schwindl, Sonia Sinaci
 
-##Vorgehensmodell: Scrum 
+## Vorgehensmodell: Scrum 
 
 * To do
 
-##Rollen 
+## Rollen 
  
-###Productowner: Jonas Preusch
+### Productowner: Jonas Preusch
 * Bedarfsermittlung 
 * Priorisierungen Festlegen 
 * Management 
 * Abnahme 
  
-###Scrum Master: Sonia Sinaci 
+### Scrum Master: Sonia Sinaci 
 * Team- & Prozessunterstützung 
 * Problem Management 
 * Verbesserungen Durchsetzen 
 * (Scrum) Meetings Planen und Optimieren 
 * Meeting Protokoll erstellen 
  
-###Entwicklungsteam:  Elena Schwarzbach, Jonas Preusch, Elias Schnick, Tom Schwindl, Sonia Sinaci 
+### Entwicklungsteam:  Elena Schwarzbach, Jonas Preusch, Elias Schnick, Tom Schwindl, Sonia Sinaci 
 * Arbeitsaufgaben definieren 
 * Qualität sicherstellen 
 * Aufwände Schätzen 
 * Produkt Entwickeln 
 * Feedback geben und umsetzen 
  
-###Dozent/Kunde: prof. Dr. Sascha Wanninger    
+### Dozent/Kunde: prof. Dr. Sascha Wanninger    
 * Kunde 
 
-##Zugehörige Dokumente: 
+## Zugehörige Dokumente: 
 * Projekt Skizze
 * Meeting Protokolle 
 * Requirements 
