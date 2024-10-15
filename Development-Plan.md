@@ -47,4 +47,10 @@
 * Meeting Protokolle 
 * Requirements 
 * User Manual 
+
+### Aktivitätsdiagramme
+## Sprint Planning
+![Sprint_Planning drawio](https://github.com/user-attachments/assets/8982bc65-f59c-45eb-a03b-b02fe4e2de2b)
+
+
  
