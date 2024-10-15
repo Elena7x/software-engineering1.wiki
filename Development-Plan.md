@@ -11,6 +11,7 @@
 
 **Change log:**  
 
+
 **Distribution List:** Elena Schwarzbach, Jonas Preusch, Elias Schnick, Tom Schwindl, Sonia Sinaci
 
 ## Vorgehensmodell: Scrum 
