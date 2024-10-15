@@ -57,9 +57,9 @@
 ![Sprint_Meeting drawio](https://github.com/user-attachments/assets/71885218-948f-4472-b652-0f96c529e884)
 
 ### Sprint Review
-![SE_Sprint_Review drawio](https://github.com/user-attachments/assets/55d1bb6d-9d93-4eb9-8afd-ffa3b4ad6734)
+![SE_Sprint_Review drawio](https://github.com/user-attachments/assets/de185f8b-3457-42b7-b4c3-053027d171e3)
 
 ### Sprint Retrospektive
-![SE_Sprint_Retrospektive drawio](https://github.com/user-attachments/assets/8dfb4b89-2a9c-4e54-846c-4fe6295023df)
+![SE_Sprint_Retrospektive drawio](https://github.com/user-attachments/assets/b93bb7dd-c16a-4c58-9ee9-af37ef34e96e)
 
  
