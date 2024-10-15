@@ -5,12 +5,12 @@
 
 **Autor:** Sonia Sinaci
 
-**Version:** 1.0.0
+**Version:** 1.1.0
 
 **Prüfer:** Elena Schwarzbach, Jonas Preusch, Elias Schnick, Tom Schwindl
 
 **Change log:**  
-
+* Hinzufügen der Aktivitätsdiagramme (15.10.2024)
 
 **Distribution List:** Elena Schwarzbach, Jonas Preusch, Elias Schnick, Tom Schwindl, Sonia Sinaci
 
