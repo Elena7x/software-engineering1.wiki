@@ -52,5 +52,13 @@
 ### Sprint Planning
 ![Sprint_Planning drawio](https://github.com/user-attachments/assets/8982bc65-f59c-45eb-a03b-b02fe4e2de2b)
 
+### Sprint Meetings
+![Sprint_Meeting drawio](https://github.com/user-attachments/assets/71885218-948f-4472-b652-0f96c529e884)
+
+### Sprint Review
+![SE_Sprint_Review drawio](https://github.com/user-attachments/assets/55d1bb6d-9d93-4eb9-8afd-ffa3b4ad6734)
+
+### Sprint Retrospektive
+![SE_Sprint_Retrospektive drawio](https://github.com/user-attachments/assets/8dfb4b89-2a9c-4e54-846c-4fe6295023df)
 
  
