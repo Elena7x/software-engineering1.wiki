@@ -51,7 +51,7 @@ Autor: Elena Schwarzbach
 * Produkt Entwickeln 
 * Feedback geben und umsetzen 
  
-### Dozent/Kunde: prof. Dr. Sascha Wanninger    
+### Dozent/Kunde: Herr Sascha Wanninger    
 * Kunde 
 
 ## Zugehörige Dokumente: 
