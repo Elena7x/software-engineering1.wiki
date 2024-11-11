@@ -6,3 +6,4 @@
 [Vorlage](https://github.com/HerrFaker/sofware-engineering1/wiki/Meeting-Protokoll-Vorlage)
 * [11.10 Meeting 1](https://github.com/HerrFaker/sofware-engineering1/wiki/%E2%80%9011.10-Meeting-1)
 * [08.10 Meeting ](https://github.com/HerrFaker/sofware-engineering1/wiki/%E2%80%9008.11-Meeting)
+* [11.11 Meeting ](https://github.com/HerrFaker/sofware-engineering1/wiki/%E2%80%9011.11-Meeting)
