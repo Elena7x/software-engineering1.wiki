@@ -28,11 +28,12 @@ Autor: Elena Schwarzbach
 
 
 #### Sprint Retrospektive
-![SE_Sprint_Retrospektive drawio](https://github.com/user-attachments/assets/b93bb7dd-c16a-4c58-9ee9-af37ef34e96e)
+![SE_Sprint_Retrospektive drawio](https://github.com/user-attachments/assets/1cc255ad-6a4e-468c-99dc-5cb63f059b2d)
 
 ## Rollen 
  
 ### Productowner: Jonas Preusch
+
 * Bedarfsermittlung 
 * Priorisierungen Festlegen 
 * Management 
