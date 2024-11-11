@@ -21,10 +21,11 @@ Autor: Elena Schwarzbach
 ![Sprint_Planning drawio](https://github.com/user-attachments/assets/8982bc65-f59c-45eb-a03b-b02fe4e2de2b)
 
 #### Sprint Meetings
-![Sprint_Meeting drawio](https://github.com/user-attachments/assets/75175514-513b-4893-8537-a35fc1bf73b5)
+![Sprint_Meeting drawio](https://github.com/user-attachments/assets/ece8ac63-f5f8-4d25-89c2-84ea1cb3bf99)
 
 #### Sprint Review
 ![SE_Sprint_Review drawio](https://github.com/user-attachments/assets/de185f8b-3457-42b7-b4c3-053027d171e3)
+
 
 #### Sprint Retrospektive
 ![SE_Sprint_Retrospektive drawio](https://github.com/user-attachments/assets/b93bb7dd-c16a-4c58-9ee9-af37ef34e96e)
