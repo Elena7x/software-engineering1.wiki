@@ -1,32 +1,33 @@
-Teilnehmer:
-Elena Schwarzbach, Jonas Preusch, Tom Schwindl, Sonia Sinaci
 
-Abwesende: Elias Schnick aufgrund von Krankheit 
+**Teilnehmer:**  
+Elena Schwarzbach, Jonas Preusch, Tom Schwindl, Sonia Sinaci 
 
-Datum, Ort: 08.11, Fallenbrunnen 2 88045 Friedrichshafen
+**Abwesende:**
+ Elias Schnick aufgrund von Krankheit 
 
-Moderator: Sonia Sinaci  
+**Datum, Ort:** 08.11, Fallenbrunnen 2 88045 Friedrichshafen
+ 
+**Moderator:** Sonia Sinaci 
 
-Autor: Sonia Sinaci
+**Autor:** Sonia Sinaci
 
-Ziel:
-Erarbeitung der Anforderungsanalyse 
+## Ziel: 
+* Erarbeitung der Anforderungsanalyse 
 
-Diskussionspunkte:
+## Diskussionspunkte: 
+* Analyse unserer Use Cases 
+* Erarbeiten und differenzieren von funktionalen und nicht funktionalen Anforderungen 
 
-Protokoll:
+## Protokoll: 
+* Use Case Schablone ausfüllen 
+* Aktivitätsdiagramme anfertigen 
 
-Ergebnisse des Meetings:
+## Ergebnisse des Meetings:
+* Use Cases wurden festgelegt (Fertigstellung der Aktivitätsdiagramme erfolgt im nächsten Meeting)
+* Teilweise das Erarbeiten und differenzieren von funktionalen und nicht funktionalen Anforderungen erledigt 
 
-Aktionen (Aufgaben bis zum nächsten mal):
+## Aktionen (Aufgaben bis zum nächsten mal):
+* Alle Teilnehmer sollen sich weitere Anforderungen und ggf. Use Cases ausdenken  
 
 
 
-Leitfragen:
-Was habe ich seit dem letzten Scrum Meeting bearbeitet?
-
-Was plane ich bis zum nächsten Scrum Meeting zu tun?
-
-Welche Probleme gibt es bei meiner Arbeit
-
-Welche Aufgaben gibt es noch zu tun?
