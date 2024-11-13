@@ -26,7 +26,7 @@
 - Sprint Review: Präsentation des Arbeitsergebnisses und Feedback des Product Owners.
 - Sprint Retrospective: Reflexion und Verbesserung des Prozesses für den nächsten Sprint.
 
-###Vorteile von Scrum:
+### Vorteile von Scrum:
 - Hohe Flexibilität und Anpassungsfähigkeit.
 - Starke Fokussierung auf den Kunden und dessen Bedürfnisse.
 - Kontinuierliche Verbesserung und schnelle Lieferung von funktionierenden Produktteilen.
