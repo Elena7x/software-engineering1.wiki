@@ -13,6 +13,24 @@
 **Distribution List:** Elena Schwarzbach, Jonas Preusch, Elias Schnick, Tom Schwindl, Sonia Sinaci
 
 ## Vorgehensmodell: Scrum 
+* flexibel und iterativ
+* Entwicklung erfolgt in wiederkehrenden Zyklen (Sprints)
+*Alle Teammitglieder haben Zugang zu wichtigen Informationen (z.B. über Fortschritt, Hindernisse)
+*Nach jedem Sprint wird das Produkt und der Prozess überprüft und ggf. angepasst
+
+### Wichtg: 
+- Product Backlog: Priorisierte Liste aller Anforderungen und Features.
+- Sprint Backlog: Aufgabenliste für den aktuellen Sprint.
+- Inkrement: Fertiggestelltes, potenziell auslieferbares Produkt am Ende eines Sprints. (Später) 
+- Sprint Planning: Planung der Aufgaben für den kommenden Sprint.
+- Sprint Review: Präsentation des Arbeitsergebnisses und Feedback des Product Owners.
+- Sprint Retrospective: Reflexion und Verbesserung des Prozesses für den nächsten Sprint.
+
+###Vorteile von Scrum:
+- Hohe Flexibilität und Anpassungsfähigkeit.
+- Starke Fokussierung auf den Kunden und dessen Bedürfnisse.
+- Kontinuierliche Verbesserung und schnelle Lieferung von funktionierenden Produktteilen.
+
 ### Aktivitätsdiagramme
 Autor: Elena Schwarzbach
 #### Sprint Planning
