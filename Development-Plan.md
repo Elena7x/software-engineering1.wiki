@@ -9,6 +9,7 @@
 **Change log:**  
 * Hinzufügen der Aktivitätsdiagramme (15.10.2024)
 * Projektname geändert (16.10.2014) 
+* Einfügen einer Beschreibung des Vorgehensmodells Scrum (.11.2024)
 
 **Distribution List:** Elena Schwarzbach, Jonas Preusch, Elias Schnick, Tom Schwindl, Sonia Sinaci
 
