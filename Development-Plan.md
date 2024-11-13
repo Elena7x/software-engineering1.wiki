@@ -16,8 +16,8 @@
 ## Vorgehensmodell: Scrum 
 * flexibel und iterativ
 * Entwicklung erfolgt in wiederkehrenden Zyklen (Sprints)
-*Alle Teammitglieder haben Zugang zu wichtigen Informationen (z.B. über Fortschritt, Hindernisse)
-*Nach jedem Sprint wird das Produkt und der Prozess überprüft und ggf. angepasst
+* Alle Teammitglieder haben Zugang zu wichtigen Informationen (z.B. über Fortschritt, Hindernisse)
+* Nach jedem Sprint wird das Produkt und der Prozess überprüft und ggf. angepasst
 
 ### Wichtg: 
 - Product Backlog: Priorisierte Liste aller Anforderungen und Features.
