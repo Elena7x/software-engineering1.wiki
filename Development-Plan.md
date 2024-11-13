@@ -1,7 +1,4 @@
-# Name -To do 
-* StudyMate
-* StudyMaster 
-* DHBWPlan 
+# Name -StudyMaster
 
 **Autor:** Sonia Sinaci
 
@@ -11,6 +8,7 @@
 
 **Change log:**  
 * Hinzufügen der Aktivitätsdiagramme (15.10.2024)
+* Projektname geändert (16.10.2014) 
 
 **Distribution List:** Elena Schwarzbach, Jonas Preusch, Elias Schnick, Tom Schwindl, Sonia Sinaci
 
