@@ -45,7 +45,8 @@ Die App soll auch bei einer großen Anzahl von Aufgaben schnell und effizient ar
 ### Weitere optionale Anforderungen:
 * #### Deployment 
 * #### API Schnittstelle (Frontends können beliebig ausgetauscht werden)
-
+* ### Materialmanagement: Speichern von Vorlesungsunterlagen und Links
+* ### Lernpläne: Zeitmanagement für Prüfungen oder Semesterprojekte.
 ----------------------------------------
 Kalenderansicht anzeigen
 Beschreibung: Der Benutzer möchte die Kalenderansicht aufrufen, um einen Überblick über seine Termine zu erhalten.
