@@ -1,5 +1,5 @@
 - [Home](https://github.com/HerrFaker/sofware-engineering1/wiki)
-- [Projekt Skizze](Projekt Skizze)
+- [Projekt Skizze](Projekt_Skizze)
 - [Development Plan](Development Plan)
 - [Anforderungsanalyse](Anforderungsanalyse)
 - [Use Case: Aufgabenmanagement (1)](Anforderungsanalyse/Use Case: Aufgabenmanagement (1))
