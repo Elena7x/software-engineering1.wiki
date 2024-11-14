@@ -26,9 +26,9 @@
 #### Anforderungstext
 Der Benutzer soll den Status einer Aufgabe ändern können  
 #### Rationale
-Effizienz und Produktivität: Benutzer können ihre täglichen und langfristigen Aufgaben besser organisieren.
+- Effizienz und Produktivität: Benutzer können ihre täglichen und langfristigen Aufgaben besser organisieren.
 #### Fit Criterion
-Die Anwendung soll den Status "Offen", "In Bearbeitung" und "Erledigt" unterstützen.
+- Die Anwendung soll den Status "Offen", "In Bearbeitung" und "Erledigt" unterstützen.
 
 ### 2. Aufgaben verschiedenen Kategorien zuordnen
 #### Anforderungstext
@@ -37,7 +37,7 @@ Der Benutzer soll Aufgaben verschiedenen Kategorien zuordnen und ändern können
 - Effizienz und Produktivität: Benutzer können ihre täglichen und langfristigen Aufgaben besser organisieren.
 - Flexibilität: da das Anpassen ermöglicht ist können Veränderungen der Kategorien oder der Dringlichkeit flexibel angepasst werden. 
 #### Fit Criterion
-Die Anwendung soll mindestens 5 Kategorien mit verschiedener farblicher Kennzeichnung unterstützen.
+- Die Anwendung soll mindestens 5 Kategorien mit verschiedener farblicher Kennzeichnung unterstützen.
 
 ### 3. Priorität festlegen 
 #### Anforderungstext
@@ -46,12 +46,12 @@ Der Benutzer soll die Priorität einer Aufgabe festlegen und ändern können
 - Effizienz und Produktivität: Benutzer können ihre täglichen und langfristigen Aufgaben besser organisieren.
 - Flexibilität: da das Anpassen ermöglicht ist können Veränderungen der Kategorien oder der Dringlichkeit flexibel angepasst werden. 
 #### Fit Criterion
-Die Anwendung soll die Prioritäten Hoch, Mittel, Niedrig unterstützen.
+- Die Anwendung soll die Prioritäten Hoch, Mittel, Niedrig unterstützen.
 
 ### 4. Automatische Speicherung
 #### Anforderungstext
 Alle erstellten, bearbeiteten und gelöschten Aufgaben sollen automatisch gespeichert werden
 #### Rationale
-Im falle eines Fehlers sind Daten gespeichert 
+- Im falle eines Fehlers sind Daten gespeichert 
 #### Fit Criterion
 
