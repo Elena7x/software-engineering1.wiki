@@ -2,6 +2,8 @@
 * [Projekt Skizze](https://github.com/HerrFaker/sofware-engineering1/wiki/Projekt-Skizze )
 * [Development Plan](https://github.com/HerrFaker/sofware-engineering1/wiki/Development-Plan)
 * [Anforderungsanalyse](https://github.com/HerrFaker/sofware-engineering1/wiki/Anforderungsanalyse)
+  - [Use Case: Aufgabenmanagement (1)](https://github.com/HerrFaker/sofware-engineering1/wiki/Use-Case:-Aufgabenmanagement-(1))
+  - [Use Case: Aufgabenorganisation (2)](https://github.com/HerrFaker/sofware-engineering1/wiki/Use-Case:-Aufgabenorganisation-(2))
   - [Glossar](Glossar)
 ## Meetings
 [Vorlage](https://github.com/HerrFaker/sofware-engineering1/wiki/Meeting-Protokoll-Vorlage)
