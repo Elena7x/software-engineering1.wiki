@@ -15,7 +15,7 @@
 | Kritikalität | 3 | hoch |
 | Verknüpfungen | 3 | Aufgabenmanagement (1) |
 | funktionale Anforderungen | 4 | - Der Benutzer soll den Status einer Aufgabe ändern können (z. B. "Offen", "In Bearbeitung", "Erledigt") <br> - Der Benutzer soll Aufgaben verschiedenen Kategorien zuordnen können (z. B. Arbeit, Privat, Einkäufe) wobei jede Kategorie eine andere Farbe besitzt. <br> - Der Benutzer soll die Priorität einer Aufgabe festlegen können (z. B. Hoch, Mittel, Niedrig) <br> - Alle erstellten, bearbeiteten und gelöschten Aufgaben sollen automatisch gespeichert werden |
-| nicht-funktionale Anforderungen | 4 | Die Benutzeroberfläche soll intuitiv und leicht verständlich sein. <br> Die Reaktionszeit beim Erstellen und Bearbeiten von Aufgaben soll weniger als 1 Sekunde betragen. |
+| nicht-funktionale Anforderungen | 4 | - Die Benutzeroberfläche soll intuitiv und leicht verständlich sein. <br> - Die Reaktionszeit beim Erstellen und Bearbeiten von Aufgaben soll weniger als 1 Sekunde betragen. |
 
 ## Aktivitätsdiagramme
 
@@ -25,7 +25,8 @@
 - Die Aufgabenorganisation soll dem Benutzer ermöglichen, Aufgaben zu planen indem diese farblich gruppiert werden, Fristen festzulegen und den Fortschritt zu überwachen.
 
 ### Rationale
-- Begründung, warum ist diese Anforderung wichtig
+- Effizienz und Produktivität: Benutzer können ihre täglichen und langfristigen Aufgaben besser organisieren. 
+- Flexibilität: da das Anpassen ermöglicht ist können Veränderungen der Kategorien oder der Dringlichkeit flexibel angepasst werden. 
 
 ### Fit Criterion
-- Messgröße für die Anforderung festlegen (auch wenn sie unrealistisch ist)
+- Die Anwendung soll mindestens 5 verschiedene Kategorien und 3 Prioritätsstufen mit verschiedenen Farben unterstützen
