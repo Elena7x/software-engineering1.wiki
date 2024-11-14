@@ -14,12 +14,8 @@
 | alternative Abläufe | 3 | Durch klicken auf einer Aufgabe bekommt man ein Menü indem man Kategorien und Dringlichkeiten anpassen oder die Aufgabe als erledigt markieren kann |
 | Kritikalität | 3 | hoch |
 | Verknüpfungen | 3 | Aufgabenmanagement (1) |
-| funktionale Anforderungen | 4 | Der Benutzer soll den Status einer Aufgabe ändern können (z. B. "Offen", "In Bearbeitung", "Erledigt") <br>
-Der Benutzer soll Aufgaben verschiedenen Kategorien zuordnen können (z. B. Arbeit, Privat, Einkäufe) wobei jede Kategorie eine andere Farbe besitzt. <br>
-Der Benutzer soll die Priorität einer Aufgabe festlegen können (z. B. Hoch, Mittel, Niedrig) <br>
-Alle erstellten, bearbeiteten und gelöschten Aufgaben sollen automatisch gespeichert werden |
-| nicht-funktionale Anforderungen | 4 | Die Benutzeroberfläche soll intuitiv und leicht verständlich sein. <br>
-Die Reaktionszeit beim Erstellen und Bearbeiten von Aufgaben soll weniger als 1 Sekunde betragen. |
+| funktionale Anforderungen | 4 | Der Benutzer soll den Status einer Aufgabe ändern können (z. B. "Offen", "In Bearbeitung", "Erledigt") <br> Der Benutzer soll Aufgaben verschiedenen Kategorien zuordnen können (z. B. Arbeit, Privat, Einkäufe) wobei jede Kategorie eine andere Farbe besitzt. <br> Der Benutzer soll die Priorität einer Aufgabe festlegen können (z. B. Hoch, Mittel, Niedrig) <br> Alle erstellten, bearbeiteten und gelöschten Aufgaben sollen automatisch gespeichert werden |
+| nicht-funktionale Anforderungen | 4 | Die Benutzeroberfläche soll intuitiv und leicht verständlich sein. <br> Die Reaktionszeit beim Erstellen und Bearbeiten von Aufgaben soll weniger als 1 Sekunde betragen. |
 
 ## Aktivitätsdiagramme
 
