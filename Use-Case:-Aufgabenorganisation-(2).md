@@ -30,7 +30,7 @@ Effizienz und Produktivität: Benutzer können ihre täglichen und langfristigen
 #### Fit Criterion
 Die Anwendung soll den Status "Offen", "In Bearbeitung" und "Erledigt" unterstützen.
 
-###Aufgaben verschiedenen Kategorien zuordnen
+### Aufgaben verschiedenen Kategorien zuordnen
 #### Anforderungstext
 Der Benutzer soll Aufgaben verschiedenen Kategorien zuordnen und ändern können (z. B. Arbeit, Privat, Einkäufe) wobei jede Kategorie eine andere Farbe besitzt.
 #### Rationale
