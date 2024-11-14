@@ -2,7 +2,7 @@
 
 **Autor:** Sonia Sinaci
 
-**Version:** 1.1.0
+**Version:** 1.1.2
 
 **Prüfer:** Elena Schwarzbach, Jonas Preusch, Elias Schnick, Tom Schwindl
 
