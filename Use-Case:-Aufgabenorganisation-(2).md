@@ -4,7 +4,7 @@
 | Paket           | 2 | - |
 | Autor           | 1 | Sonia Sinaci |
 | Version         | 1 | 1.0.0 |
-| Kurzbeschreibung | 1 | Aufgaben können nach Kategorien und Prioritäten gefiltert, als erledigt markieren und gelöschte Aufgaben in einem Archiv gespeichert werden. |
+| Kurzbeschreibung | 1 | Aufgaben können nach Kategorien und Prioritäten gefiltert oder als erledigt markiert werden und gelöschte/erledigte Aufgaben werden in einem Archiv gespeichert |
 | beteiligte Aktoren | 1 | Projektgruppe |
 | Fachverantwortlicher | 1 | Sonia Sinaci |
 | Referenzen      | 2 | - |
