@@ -18,7 +18,8 @@
 | nicht-funktionale Anforderungen | 4 | - Die Benutzeroberfläche soll intuitiv und leicht verständlich sein. <br> - Die Reaktionszeit beim Erstellen und Bearbeiten von Aufgaben soll weniger als 1 Sekunde betragen. |
 
 ## Aktivitätsdiagramme
-![Aufgabenorganisation drawio (1)](https://github.com/user-attachments/assets/ad1d649b-052a-4d84-9faf-67986cfe1c6a)
+![Aufgabenorganisation drawio (2)](https://github.com/user-attachments/assets/931e8134-893a-447c-9c2c-d5decb1f852f)
+
 
 
 ## Anforderungen
