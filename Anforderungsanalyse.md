@@ -10,6 +10,7 @@
 
 **Distribution List:** Elena Schwarzbach, Jonas Preusch, Elias Schnick, Tom Schwindl, Sonia Sinaci
 
+## Vorlage Use Case Schablone
 
 |Name des Use Case| 1 | Kurze Beschreibung (Nomen + Verb) |
 |:-----------------|:---:|:----------------|
