@@ -12,4 +12,4 @@
 
 | Begriff | Beschreibung |
 |:--------|:-------------|
-|Begriff 1|Beschreibung 1|
+|Datenfelder (Aufgabe)| Datenfelder einer Aufgabe sind definierte Eingabeelemente, die zur Speicherung und Verwaltung der Informationen einer Aufgabe verwendet werden. <br> Die Datenfelder sind Titel, Beschreibung, Fälligkeitsdatum, Priorität und Kategorie |
