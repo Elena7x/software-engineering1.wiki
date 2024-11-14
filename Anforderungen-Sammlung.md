@@ -18,14 +18,14 @@
 	
 ### Funktionale Anforderungen:
 	
-* #### [Aufgabenmanagement:](https://github.com/HerrFaker/sofware-engineering1/wiki/Use-Case:-Aufgabenmanagement-(1)) 
+* #### [Aufgabenmanagement:](https://github.com/HerrFaker/sofware-engineering1/wiki/Use-Case:-Aufgabenmanagement-(1)) (Elena) 
 Benutzer können neue Aufgaben erstellen.
 Aufgaben enthalten Titel, Beschreibung, Fälligkeitsdatum, Priorität (hoch, mittel, niedrig) und Kategorie (z.B. Hausaufgaben, Projekte). [Seite des Use Case]
 	  
-* #### [Aufgabenorganisation:](https://github.com/HerrFaker/sofware-engineering1/wiki/Use-Case:-Aufgabenorganisation-(2)) 
+* #### [Aufgabenorganisation:](https://github.com/HerrFaker/sofware-engineering1/wiki/Use-Case:-Aufgabenorganisation-(2)) (Sonia)
 Aufgaben können nach Kategorien (z.B. Kurs, persönliche Aufgaben) und Prioritäten gefiltert werden. Benutzer können Aufgaben als erledigt markieren und gelöschte Aufgaben in einem Archiv speichern.
 	
-* #### Erinnerungen:
+* #### Erinnerungen: (Tom)
 Benutzer erhalten Erinnerungen für anstehende Aufgaben basierend auf ihrem Fälligkeitsdatum.
 	  
 * #### Benutzerfreundliche Oberfläche: 
@@ -45,7 +45,7 @@ Die App soll auch bei einer großen Anzahl von Aufgaben schnell und effizient ar
 ### Weitere optionale Anforderungen:
 * #### Deployment 
 * #### API Schnittstelle (Frontends können beliebig ausgetauscht werden)
-* ### Materialmanagement: Speichern von Vorlesungsunterlagen und Links
+* ### Materialmanagement: Speichern von Vorlesungsunterlagen und Links (Jonas)
 * ### Lernpläne: Zeitmanagement für Prüfungen oder Semesterprojekte.
 ----------------------------------------
 Kalenderansicht anzeigen
