@@ -16,3 +16,15 @@
 | Verknüpfungen | 3 | Welche Zusammenhänge bestehen zu anderen Use Cases |
 | funktionale Anforderungen | 4 | konkrete funktionale Anforderungen |
 | nicht-funktionale Anforderungen | 4 | konkrete nicht-funktionale Anforderungen |
+
+## Aktivitätsdiagramme
+
+## Anforderungen
+### Anforderungstext
+- Kurze Beschreibung
+
+### Rationale
+- Begründung, warum ist diese Anforderung wichtig
+
+### Fit Criterion
+- Messgröße für die Anforderung festlegen (auch wenn sie unrealistisch ist)
