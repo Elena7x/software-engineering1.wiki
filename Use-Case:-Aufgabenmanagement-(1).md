@@ -17,8 +17,10 @@
 | funktionale Anforderungen | 4 | Aufgaben erstellen <br> Aufgaben bearbeiten <br> Aufgaben löschen <br> Aufgaben speichern |
 | nicht-funktionale Anforderungen | 4 | Benutzerfreundlichkeit <br> Datenintegrität |
 
-## Aktivitätsdiagramme
 
+## Aktivitätsdiagramme
+### typischer Ablauf
+![Aufgabe_anlegen drawio](https://github.com/user-attachments/assets/5cddc07c-1825-4e29-8d3c-1eb22957a00e)
 # Anforderungen
 ## Benutzerfreundlichkeit
 Die Benutzeroberfläche soll übersichtlich und schnell zu bedienen sein
