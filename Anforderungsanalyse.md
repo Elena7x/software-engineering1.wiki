@@ -1,3 +1,16 @@
+# -StudyMaster
+
+**Autor:** Elena Schwarzbach
+
+**Version:** 1.0.0
+
+**Prüfer:** Sonia Sinaci, Jonas Preusch, Elias Schnick, Tom Schwindl
+
+**Change log:**  
+
+**Distribution List:** Elena Schwarzbach, Jonas Preusch, Elias Schnick, Tom Schwindl, Sonia Sinaci
+
+
 |Name des Use Case| 1 | Kurze Beschreibung (Nomen + Verb) |
 |:-----------------|:---:|:----------------|
 | Nummer          | 1 | Nummer zur Verwaltung |
