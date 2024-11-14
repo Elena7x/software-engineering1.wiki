@@ -3,28 +3,33 @@
 | Nummer          | 1 | 1 |
 | Paket           | 2 | - |
 | Autor           | 1 | Elena Schwarzbach |
-| Version         | 1 | 1.0.0 |
-| Kurzbeschreibung | 1 | Es sollen Aufgaben mit Titel etc. angelegt werden können |
-| beteiligte Aktoren | 1 | Projektgruppe |
+| Version         | 1 | 1.0.0 14.11.2024 |
+| Kurzbeschreibung | 1 | Es sollen Aufgaben mit Titel, Beschreibung, Fälligkeitsdatum, Priorität (hoch, mittel, niedrig) und Kategorie (z.B. Hausaufgaben, Projekte) angelegt und gespeichert werden können |
+| beteiligte Aktoren | 1 | Student (Startet Use Case durch Auswahl der Funktion "Aufgabe anlegen") |
 | Fachverantwortlicher | 1 | Elena Schwarzbach |
 | Referenzen      | 2 | - |
-| Vorbedingungen | 2 | Ein Nutzerkonto muss angelegt sein |
-| Nachbedingungen | 2 | Eine Ansicht der Aufgabe und ihrer Daten ist einsehbar |
-| typischer Ablauf | 2 | - |
-| alternative Abläufe | 3 | - |
-| Kritikalität | 3 | sehr hoch |
+| Vorbedingungen | 2 | Die Anwendung ist vollständig installiert und gestartet |
+| Nachbedingungen | 2 | Aufgabe und ihre Daten sind gespeichert, einsehbar und änderbar |
+| typischer Ablauf | 2 | 1. Nutzer wählt die Funktionalität "Aufgabe anlegen" <br> 2. Der Nutzer legt eine neue Aufgabe mit den zugehörigen Daten in den dafür vorgesehenen Feldern ein <br> 3. Der Nutzer speichert die angelegte Aufgabe |
+| alternative Abläufe | 3 | Der Nutzer möchte seine Eingabe abbrechen und speichert die Aufgabe nicht <br> Der Nutzer möchte ein oder mehrere Elemente der Aufgabe|
+| Kritikalität | 3 | sehr hoch, System macht ohne Funktionalität keinen Sinn |
 | Verknüpfungen | 3 | Vorbedingung für Aufgabenorganisation (2) |
-| funktionale Anforderungen | 4 | - |
-| nicht-funktionale Anforderungen | 4 | - |
+| funktionale Anforderungen | 4 | Aufgaben erstellen <br> Aufgaben bearbeiten <br> Aufgaben löschen <br> Aufgaben speichern |
+| nicht-funktionale Anforderungen | 4 | Benutzerfreundlichkeit <br> Datenintegrität |
 
 ## Aktivitätsdiagramme
 
-## Anforderungen
-### Anforderungstext
-- Kurze Beschreibung
+# Anforderungen
+## Benutzerfreundlichkeit
+Die Benutzeroberfläche soll übersichtlich und schnell zu bedienen sein
+- #### Rationale
+Studenten sollen viele Aufgaben in kurzer Zeit verwalten können, ohne sich lange in die Anwendung einarbeiten zu müssen
+- #### Fit Criterion
+Das anlegen einer neuen Aufgabe soll nicht mehr als 3 Klicks benötigen
 
-### Rationale
-- Begründung, warum ist diese Anforderung wichtig
-
-### Fit Criterion
-- Messgröße für die Anforderung festlegen (auch wenn sie unrealistisch ist)
+## Datenintegrität
+Aufgaben sollen unter keinen Umständen ungewollt verloren gehen
+- #### Rationale
+Studenten müssen sich auf die Vollständigkeit ihrer angelegten Aufgaben verlassen können, um keine Deadlines zu verpassen
+- #### Fit Criterion
+Bei Verwendung der Anwendung ohne Aufgaben anzulegen oder zu löschen muss die Anzahl an Aufgaben vor und nach der Verwendung identisch sein
