@@ -1,19 +1,19 @@
 |Name des Use Case| 1 | Aufgabenorganisation |
 |:-----------------|:---:|:----------------|
 | Nummer          | 1 | 2 |
-| Paket           | 2 | Teilaufgabenbereiche |
-| Autor           | 1 | Wer hat erstellt und mitgearbeitet |
-| Version         | 1 | Versionsnummer mit Änderungshistorie|
-| Kurzbeschreibung | 1 | Beschreibung was wie erreicht werden soll |
-| beteiligte Aktoren | 1 | Stakeholder |
-| Fachverantwortlicher | 1 | Wer steht für Fragen zur Verfügung |
-| Referenzen      | 2 | Informationen für Implementierung (Verweise auf Dokumente etc.) |
-| Vorbedingungen | 2 | was muss erfüllt sein, damit der Use Case starten kann |
-| Nachbedingungen | 2 | wie sieht Ergebnis aus; Ergebnisse alternativer Abläufe |
-| typischer Ablauf | 2 | welche Schritte werden durchlaufen (nur gewünscht typischer Ablauf) |
-| alternative Abläufe | 3 | Welche Alternativen existieren zum typischen Ablauf |
-| Kritikalität | 3 | Wie wichtig ist diese Funktionalität für das Gesamtsystem |
-| Verknüpfungen | 3 | Welche Zusammenhänge bestehen zu anderen Use Cases |
+| Paket           | 2 | - |
+| Autor           | 1 | Sonia Sinaci |
+| Version         | 1 | 1.0.0 |
+| Kurzbeschreibung | 1 | Aufgaben können nach Kategorien und Prioritäten gefiltert, als erledigt markieren und gelöschte Aufgaben in einem Archiv gespeichert werden. |
+| beteiligte Aktoren | 1 | Projektgruppe |
+| Fachverantwortlicher | 1 | Sonia Sinaci |
+| Referenzen      | 2 | - |
+| Vorbedingungen | 2 | Eine Aufgabe muss angelegt sein |
+| Nachbedingungen | 2 | Farbliche Kennzeichnung der einzelnen Aufgaben, erledigte Aufgaben verschwinden aus der Ansicht und werden im Archiv gespeichert |
+| typischer Ablauf | 2 | Direkt nach dem Erstellen einer Aufgabe können Kategorien, Dringlichkeiten in einen Menü eingestellt werden |
+| alternative Abläufe | 3 | Durch klicken auf einer Aufgabe bekommt man ein Menü indem man Kategorien, Dringlichkeiten anpassen kann oder die Aufgabe als erledigt markieren kann |
+| Kritikalität | 3 | hoch |
+| Verknüpfungen | 3 | Aufgabenmanagement (1) |
 | funktionale Anforderungen | 4 | konkrete funktionale Anforderungen |
 | nicht-funktionale Anforderungen | 4 | konkrete nicht-funktionale Anforderungen |
 
