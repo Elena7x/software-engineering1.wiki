@@ -14,3 +14,36 @@
 * Das System soll so entwickelt werden, dass es leicht erweiterbar und wartbar ist, um zukünftige Funktionen oder Verbesserungen einfach implementieren zu können.
 * **Erfolgskriterium:** Die Architektur der Anwendung ist modular und flexibel, sodass neue Features wie Teamaufgaben oder Kalenderintegration problemlos hinzugefügt werden können.
 
+## Anforderungen
+	
+### Funktionale Anforderungen:
+	
+* #### Aufgabenmanagement: 
+Benutzer können neue Aufgaben erstellen.
+Aufgaben enthalten Titel, Beschreibung, Fälligkeitsdatum, Priorität (hoch, mittel, niedrig) und Kategorie (z.B. Hausaufgaben, Projekte).
+	  
+* #### Aufgabenorganisation: 
+Aufgaben können nach Kategorien (z.B. Kurs, persönliche Aufgaben) und Prioritäten gefiltert werden. Benutzer können Aufgaben als erledigt markieren und gelöschte Aufgaben in einem Archiv speichern.
+	
+* #### Erinnerungen:
+Benutzer erhalten Erinnerungen für anstehende Aufgaben basierend auf ihrem Fälligkeitsdatum.
+	  
+* #### Benutzerfreundliche Oberfläche: 
+Einfache und intuitive Benutzeroberfläche, die die Verwaltung von Aufgaben ermöglicht. Responsive Design.
+	
+### Nicht-funktionale Anforderungen:
+	
+* #### Zuverlässigkeit: 
+Das System soll robust und zuverlässig arbeiten. 
+	  
+* #### Sicherheit: 
+Benutzerdaten sollen sicher gespeichert werden.
+	
+* #### Leistung: 
+Die App soll auch bei einer großen Anzahl von Aufgaben schnell und effizient arbeiten.
+	
+### Weitere optionale Anforderungen:
+* #### Deployment 
+* #### API Schnittstelle (Frontends können beliebig ausgetauscht werden)
+
+
