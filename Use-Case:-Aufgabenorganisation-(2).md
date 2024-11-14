@@ -10,8 +10,8 @@
 | Referenzen      | 2 | - |
 | Vorbedingungen | 2 | Eine Aufgabe muss angelegt sein |
 | Nachbedingungen | 2 | Farbliche Kennzeichnung der Aufgaben, erledigte Aufgaben verschwinden aus der Ansicht und werden im Archiv gespeichert |
-| typischer Ablauf | 2 | Direkt nach dem Erstellen einer Aufgabe können Kategorien, Dringlichkeiten in einen Menü eingestellt werden |
-| alternative Abläufe | 3 | Durch klicken auf einer Aufgabe bekommt man ein Menü indem man Kategorien, Dringlichkeiten anpassen kann oder die Aufgabe als erledigt markieren kann |
+| typischer Ablauf | 2 | Direkt nach dem Erstellen einer Aufgabe können Kategorien und Dringlichkeiten in einen Menü eingestellt werden |
+| alternative Abläufe | 3 | Durch klicken auf einer Aufgabe bekommt man ein Menü indem man Kategorien und Dringlichkeiten anpassen oder die Aufgabe als erledigt markieren kann |
 | Kritikalität | 3 | hoch |
 | Verknüpfungen | 3 | Aufgabenmanagement (1) |
 | funktionale Anforderungen | 4 | konkrete funktionale Anforderungen |
