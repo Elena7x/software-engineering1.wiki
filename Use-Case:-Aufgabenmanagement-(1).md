@@ -18,3 +18,13 @@
 | nicht-funktionale Anforderungen | 4 | - |
 
 ## Aktivitätsdiagramme
+
+## Anforderungen
+### Anforderungstext
+- Kurze Beschreibung
+
+### Rationale
+- Begründung, warum ist diese Anforderung wichtig
+
+### Fit Criterion
+- Messgröße für die Anforderung festlegen (auch wenn sie unrealistisch ist)
