@@ -1,4 +1,4 @@
-## Projectmanagement: 
+## Projektmanagement: 
 * [Projekt Skizze](https://github.com/HerrFaker/sofware-engineering1/wiki/Projekt-Skizze )
 * [Development Plan](https://github.com/HerrFaker/sofware-engineering1/wiki/Development-Plan)
 * [Anforderungsanalyse](https://github.com/HerrFaker/sofware-engineering1/wiki/Anforderungsanalyse)
