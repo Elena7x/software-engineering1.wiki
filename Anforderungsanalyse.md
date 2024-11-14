@@ -44,5 +44,7 @@
 - Messgröße für die Anforderung festlegen (auch wenn sie unrealistisch ist)
 
 ## Use Cases
-### 1: Aufgabenmanagement
-### 2: Aufgabenorganisation
+### 1: Aufgabenmanagement (Elena)
+### 2: Aufgabenorganisation (Sonia)
+### 3: Erinnerungen (Tom)
+### 4: Materialmanagement (Jonas)
