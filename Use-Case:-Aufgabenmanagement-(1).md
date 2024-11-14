@@ -4,14 +4,14 @@
 | Paket           | 2 | - |
 | Autor           | 1 | Elena Schwarzbach |
 | Version         | 1 | 1.0.0 14.11.2024 |
-| Kurzbeschreibung | 1 | Es sollen Aufgaben mit Titel, Beschreibung, Fälligkeitsdatum, Priorität (hoch, mittel, niedrig) und Kategorie (z.B. Hausaufgaben, Projekte) angelegt und gespeichert werden können |
+| Kurzbeschreibung | 1 | Es sollen Aufgaben mit den Datenfeldern Titel, Beschreibung, Fälligkeitsdatum, Priorität (hoch, mittel, niedrig) und Kategorie (z.B. Hausaufgaben, Projekte) angelegt und gespeichert werden können |
 | beteiligte Aktoren | 1 | Student (Startet Use Case durch Auswahl der Funktion "Aufgabe anlegen") |
 | Fachverantwortlicher | 1 | Elena Schwarzbach |
 | Referenzen      | 2 | - |
 | Vorbedingungen | 2 | Die Anwendung ist vollständig installiert und gestartet |
-| Nachbedingungen | 2 | Aufgabe und ihre Daten sind gespeichert, einsehbar und änderbar |
-| typischer Ablauf | 2 | 1. Nutzer wählt die Funktionalität "Aufgabe anlegen" <br> 2. Der Nutzer legt eine neue Aufgabe mit den zugehörigen Daten in den dafür vorgesehenen Feldern ein <br> 3. Der Nutzer speichert die angelegte Aufgabe |
-| alternative Abläufe | 3 | Der Nutzer möchte seine Eingabe abbrechen und speichert die Aufgabe nicht <br> Der Nutzer möchte ein oder mehrere Elemente der Aufgabe|
+| Nachbedingungen | 2 | Aufgabe und ihre Datenfelder sind gespeichert, einsehbar und änderbar |
+| typischer Ablauf | 2 | 1. Nutzer wählt die Funktionalität "Aufgabe anlegen" <br> 2. Der Nutzer legt eine neue Aufgabe mit den zugehörigen Daten in den dafür vorgesehenen Feldern an <br> 3. Der Nutzer speichert die angelegte Aufgabe |
+| alternative Abläufe | 3 | Der Nutzer möchte seine Eingabe abbrechen und speichert die Aufgabe nicht <br> Der Nutzer möchte ein oder mehrere Datenfelder der Aufgabe ändern|
 | Kritikalität | 3 | sehr hoch, System macht ohne Funktionalität keinen Sinn |
 | Verknüpfungen | 3 | Vorbedingung für Aufgabenorganisation (2) |
 | funktionale Anforderungen | 4 | Aufgaben erstellen <br> Aufgaben bearbeiten <br> Aufgaben löschen <br> Aufgaben speichern |
