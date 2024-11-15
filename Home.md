@@ -7,6 +7,8 @@
   - [Use Case: Erinnerungen (3)](https://github.com/HerrFaker/sofware-engineering1/wiki/Use-Case:-Erinnerungen-(3))
   - [Use Case: Materialmanagement (4)](https://github.com/HerrFaker/sofware-engineering1/wiki/Use-Case:-Materialmanagement-(4))
   - [Glossar](Glossar)
+* [Analyseklassenmodell]()
+
 ## Meetings
 [Vorlage](https://github.com/HerrFaker/sofware-engineering1/wiki/Meeting-Protokoll-Vorlage)
 * [08.10 Meeting ](https://github.com/HerrFaker/sofware-engineering1/wiki/%E2%80%9008.11-Meeting)
