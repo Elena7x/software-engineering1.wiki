@@ -4,6 +4,7 @@
 * [Anforderungsanalyse](https://github.com/HerrFaker/sofware-engineering1/wiki/Anforderungsanalyse)
   - [Use Case: Aufgabenmanagement (1)](https://github.com/HerrFaker/sofware-engineering1/wiki/Use-Case:-Aufgabenmanagement-(1))
   - [Use Case: Aufgabenorganisation (2)](https://github.com/HerrFaker/sofware-engineering1/wiki/Use-Case:-Aufgabenorganisation-(2))
+  - [Use Case: Erinnerungen (3)](https://github.com/HerrFaker/sofware-engineering1/wiki/Use-Case:-Erinnerungen-(3))
   - [Glossar](Glossar)
 ## Meetings
 [Vorlage](https://github.com/HerrFaker/sofware-engineering1/wiki/Meeting-Protokoll-Vorlage)
