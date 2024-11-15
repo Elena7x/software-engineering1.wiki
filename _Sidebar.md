@@ -9,3 +9,4 @@
   - [Use Case: Materialmanagement (4)](https://github.com/HerrFaker/sofware-engineering1/wiki/Use-Case:-Materialmanagement-(4))
 - [Analyseklassenmodell]()
 - [Glossar](Glossar)
+- [Meetings](https://github.com/HerrFaker/sofware-engineering1/wiki#meetings)
