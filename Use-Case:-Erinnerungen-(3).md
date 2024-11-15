@@ -14,7 +14,7 @@
 | alternative Abläufe | 3 | 1. Der Nutzer lässt beim anlegen einer Aufgabe automatisch eine Erinnerung für das Fälligkeitsdatum dieser erstellen. <br> 2. Der Nutzer kann das erstellen einer Erinnerung, ohne diese zu speichern, abbrechen |
 | Kritikalität | 3 | sehr niedrig, die Anwendung ist ohne diese Funktion problemlos nutzbar. |
 | Verknüpfungen | 3 | Aufgabenmanagement muss vorhanden sein (1) |
-| funktionale Anforderungen | 4 | Erinnerung erstellen <br> Erinnerung bei Aufgabenerstellung automatisch erstellen |
+| funktionale Anforderungen | 4 | Erinnerung erstellen <br> Erinnerung löschen <br> Erinnerung bei Aufgabenerstellung automatisch erstellen |
 | nicht-funktionale Anforderungen | 4 | Intuitiv bedienbare Oberfläche |
 
 
