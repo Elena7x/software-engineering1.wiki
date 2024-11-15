@@ -46,42 +46,42 @@ Die App soll auch bei einer großen Anzahl von Aufgaben schnell und effizient ar
 * #### Deployment 
 * #### API Schnittstelle (Frontends können beliebig ausgetauscht werden)
 * ### Materialmanagement: Speichern von Vorlesungsunterlagen und Links (Jonas)
+ - Einträge sollen mit Unterlagen / Datein verknüpft werden können.
+ - Einbettung von Bildern
 * ### Lernpläne: Zeitmanagement für Prüfungen oder Semesterprojekte.
 ----------------------------------------
-Kalenderansicht anzeigen
-Beschreibung: Der Benutzer möchte die Kalenderansicht aufrufen, um einen Überblick über seine Termine zu erhalten.
-Varianten:
-Tagesansicht
-Wochenansicht
-Monatsansicht
-Jahresansicht
-2. Termin erstellen
-Beschreibung: Der Benutzer kann einen neuen Termin oder ein Event hinzufügen.
-Details:
-Eingabe von Titel, Datum, Uhrzeit, Beschreibung und Ort.
-Einstellung für wiederkehrende Ereignisse (täglich, wöchentlich, monatlich, jährlich).
-Auswahl von Erinnerungen (Benachrichtigungen).
-3. Termin bearbeiten
-Beschreibung: Der Benutzer möchte einen bestehenden Termin ändern.
-Details:
-Ändern von Titel, Datum, Uhrzeit, Ort oder Beschreibung.
-Aktualisieren der Erinnerungseinstellungen.
-Bearbeiten von wiederkehrenden Terminen (einmalig oder alle zukünftigen Ereignisse).
-4. Termin löschen
-Beschreibung: Der Benutzer möchte einen bestehenden Termin entfernen.
-Details:
-Option, nur ein einzelnes Vorkommen oder die gesamte Serie (bei wiederkehrenden Terminen) zu löschen.
-Bestätigung vor dem Löschen zur Vermeidung von versehentlichen Löschungen.
-5. Erinnerungen und Benachrichtigungen
-Beschreibung: Der Benutzer erhält Erinnerungen an bevorstehende Termine.
-Details:
-Konfigurierbare Erinnerungen (z.B. 15 Minuten, 1 Stunde oder 1 Tag vorher).
-Pop-up-Benachrichtigungen und/oder E-Mail-Benachrichtigungen.
-Aufgabenverwaltung
-Beschreibung: Der Benutzer möchte Aufgaben oder To-Dos in seinen Kalender einfügen.
-Details:
-Hinzufügen von Aufgaben mit Fälligkeitsdatum.
-Markieren von Aufgaben als "erledigt".
-Sortieren und Filtern nach Priorität oder Datum.
-
-
+Kalenderansicht anzeigen <br>
+Beschreibung: Der Benutzer möchte die Kalenderansicht aufrufen, um einen Überblick über seine Termine zu erhalten. <br>
+Varianten:<br>
+Tagesansicht<br>
+Wochenansicht<br>
+Monatsansicht<br>
+Jahresansicht<br>
+2. Termin erstellen<br>
+Beschreibung: Der Benutzer kann einen neuen Termin oder ein Event hinzufügen.<br>
+Details:<br>
+Eingabe von Titel, Datum, Uhrzeit, Beschreibung und Ort.<br>
+Einstellung für wiederkehrende Ereignisse (täglich, wöchentlich, monatlich, jährlich).<br>
+Auswahl von Erinnerungen (Benachrichtigungen).<br>
+3. Termin bearbeiten<br>
+Beschreibung: Der Benutzer möchte einen bestehenden Termin ändern.<br>
+Details:<br>
+Ändern von Titel, Datum, Uhrzeit, Ort oder Beschreibung.<br>
+Aktualisieren der Erinnerungseinstellungen.<br>
+Bearbeiten von wiederkehrenden Terminen (einmalig oder alle zukünftigen Ereignisse).<br>
+4. Termin löschen<br>
+Beschreibung: Der Benutzer möchte einen bestehenden Termin entfernen.<br>
+Details:<br>
+Option, nur ein einzelnes Vorkommen oder die gesamte Serie (bei wiederkehrenden Terminen) zu löschen.<br>
+Bestätigung vor dem Löschen zur Vermeidung von versehentlichen Löschungen.<br>
+5. Erinnerungen und Benachrichtigungen<br>
+Beschreibung: Der Benutzer erhält Erinnerungen an bevorstehende Termine.<br>
+Details:<br>
+Konfigurierbare Erinnerungen (z.B. 15 Minuten, 1 Stunde oder 1 Tag vorher).<br>
+Pop-up-Benachrichtigungen und/oder E-Mail-Benachrichtigungen.<br>
+Aufgabenverwaltung<br>
+Beschreibung: Der Benutzer möchte Aufgaben oder To-Dos in seinen Kalender einfügen.<br>
+Details:<br>
+Hinzufügen von Aufgaben mit Fälligkeitsdatum.<br>
+Markieren von Aufgaben als "erledigt".<br>
+Sortieren und Filtern nach Priorität oder Datum.<br>
