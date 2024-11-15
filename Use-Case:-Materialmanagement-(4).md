@@ -12,7 +12,7 @@
 | Nachbedingungen | 2 | Link führt zur gewünschten Datei; Link kann beliebig editiert werden |
 | typischer Ablauf | 2 | 1. Nutzer bearbeitet eine bestehende oder neue Aufgabe <br> 2. Nutzer gibt den Dateipfad an <br> 3. Link wurde erstellt |
 | alternative Abläufe | 3 | Automatischer Dateipfad über Auswahl durch seperates Datei-Auswahl Fenster (Pop-Up) |
-| Kritikalität | 3 | niedrig |
+| Kritikalität | 3 | medium |
 | Verknüpfungen | 3 | [Aufgabenmanagement](https://github.com/HerrFaker/sofware-engineering1/wiki/Use-Case:-Aufgabenmanagement-(1)) |
 | funktionale Anforderungen | 4 | Link erstellen <br> Link bearbeiten <br> Link folgen / Datei öffnen |
 | nicht-funktionale Anforderungen | 4 | - |
