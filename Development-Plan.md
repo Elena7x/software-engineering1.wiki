@@ -41,8 +41,7 @@ Autor: Elena Schwarzbach
 ![Sprint_Meeting drawio](https://github.com/user-attachments/assets/ece8ac63-f5f8-4d25-89c2-84ea1cb3bf99)
 
 #### Sprint Review
-![SE_Sprint_Review drawio](https://github.com/user-attachments/assets/de185f8b-3457-42b7-b4c3-053027d171e3)
-
+![SE_Sprint_Review drawio](https://github.com/user-attachments/assets/e17c949e-7ad4-466a-afa0-06c46c4c127c)
 
 #### Sprint Retrospektive
 ![SE_Sprint_Retrospektive drawio](https://github.com/user-attachments/assets/1cc255ad-6a4e-468c-99dc-5cb63f059b2d)
