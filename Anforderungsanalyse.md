@@ -2,11 +2,12 @@
 
 **Autor:** Elena Schwarzbach
 
-**Version:** 1.0.0
+**Version:** 1.0.1
 
 **Prüfer:** Sonia Sinaci, Jonas Preusch, Elias Schnick, Tom Schwindl
 
-**Change log:**  
+**Change log:** 
+- 1.0.1: Prozessablauf Diagramm hinzugefügt
 
 **Distribution List:** Elena Schwarzbach, Jonas Preusch, Elias Schnick, Tom Schwindl, Sonia Sinaci
 
