@@ -4,7 +4,7 @@
 | Paket           | 2 | - |
 | Autor           | 1 | Tom Schwindl |
 | Version         | 1 | 1.0.0 14.11.2024 |
-| Kurzbeschreibung | 1 | Es sollen Erinnerungen mithilfe der Angabe einer Priorität, eines Datums (DD.MM.YYYY) sowie einer Uhrzeit (HH:MM:SS) und einem optionalen Text erstellt werden können. Diese Erinnerungen sollen zur angegebenen Zeit eine push-notification erstellen. |
+| Kurzbeschreibung | 1 | Es sollen Erinnerungen mithilfe der Angabe eines Datums (DD.MM.YYYY) sowie einer Uhrzeit (HH:MM:SS) und einem optionalen Text erstellt werden können. Diese Erinnerungen sollen zur angegebenen Zeit eine push-notification erstellen. |
 | beteiligte Aktoren | 1 | Student (Startet Use Case durch Auswahl der Funktion "Erinnerung erstellen") |
 | Fachverantwortlicher | 1 | Tom Schwindl |
 | Referenzen      | 2 | - |
