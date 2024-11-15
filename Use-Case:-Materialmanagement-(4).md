@@ -20,7 +20,7 @@
 
 ## Aktivitätsdiagramme
 ### typischer Ablauf
-![Ablauf_usecase4 drawio](https://github.com/user-attachments/assets/f65948a2-28f8-4598-911c-ea3389a87e02)
+![Ablauf_usecase4 drawio](https://github.com/user-attachments/assets/f79b4aa5-0350-4f5b-a0f0-2eabf24dec5e)
 # Anforderungen
 ## Benutzerfreundlichkeit
 Es soll schnell und einfach sein, eine Verknüpfung zu schaffen
