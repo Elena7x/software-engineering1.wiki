@@ -4,7 +4,7 @@
 | Paket           | 2 | - |
 | Autor           | 1 | Elena Schwarzbach |
 | Version         | 1 | 1.0.0 14.11.2024 |
-| Kurzbeschreibung | 1 | Es sollen Aufgaben mit den Datenfeldern Titel, Beschreibung, Fälligkeitsdatum, Priorität (hoch, mittel, niedrig) und Kategorie (z.B. Hausaufgaben, Projekte) angelegt und gespeichert werden können |
+| Kurzbeschreibung | 1 | Es sollen Aufgaben mit den Datenfeldern Titel, Beschreibung, Fälligkeitsdatum, Priorität (hoch, mittel, niedrig), Kategorie (z.B. Hausaufgaben, Projekte) und Material angelegt und gespeichert werden können |
 | beteiligte Aktoren | 1 | Student (Startet Use Case durch Auswahl der Funktion "Aufgabe anlegen") |
 | Fachverantwortlicher | 1 | Elena Schwarzbach |
 | Referenzen      | 2 | - |
