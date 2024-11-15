@@ -11,10 +11,7 @@
 **Distribution List:** Elena Schwarzbach, Jonas Preusch, Elias Schnick, Tom Schwindl, Sonia Sinaci
 
 ## Use Cases
-### 1: Aufgabenmanagement (Elena)
-### 2: Aufgabenorganisation (Sonia)
-### 3: Erinnerungen (Tom)
-### 4: Materialmanagement (Jonas)
+![Prozessablauf_uebersicht drawio](https://github.com/user-attachments/assets/68e9d0da-cf60-4187-8bbd-4fb9f1e923c5)
 ## Vorlage Use Cases
 
 |Name des Use Case| 1 | Kurze Beschreibung (Nomen + Verb) |
@@ -37,7 +34,7 @@
 | nicht-funktionale Anforderungen | 4 | konkrete nicht-funktionale Anforderungen |
 
 ## Aktivitätsdiagramme
-![Prozessablauf_uebersicht drawio](https://github.com/user-attachments/assets/68e9d0da-cf60-4187-8bbd-4fb9f1e923c5)
+
 
 ## Anforderungen
 ### Anforderungstext
