@@ -8,7 +8,7 @@
   - [Use Case: Materialmanagement (4)](https://github.com/HerrFaker/sofware-engineering1/wiki/Use-Case:-Materialmanagement-(4))
 * [Analyseklassenmodell]()
 
-*[Glossar](Glossar)
+* [Glossar](Glossar)
 
 ## Meetings
 [Vorlage](https://github.com/HerrFaker/sofware-engineering1/wiki/Meeting-Protokoll-Vorlage)
