@@ -10,8 +10,8 @@
 | Referenzen      | 2 | Use Case 1 (Aufgabenmanagement) |
 | Vorbedingungen | 2 | Aufgabe erstellt und Datei zur Verlinkung existiert |
 | Nachbedingungen | 2 | Link führt zur gewünschten Datei; Link kann beliebig editiert werden |
-| typischer Ablauf | 2 | 1. Nutzer bearbeitet eine bestehende oder neue Aufgabe <br> 2. Nutzer gibt den Dateipfad <br> 3. Link wurde erstellt |
-| alternative Abläufe | 3 | - |
+| typischer Ablauf | 2 | 1. Nutzer bearbeitet eine bestehende oder neue Aufgabe <br> 2. Nutzer gibt den Dateipfad an <br> 3. Link wurde erstellt |
+| alternative Abläufe | 3 | - Automatischer Dateipfad über Auswahl durch Datei-Picker |
 | Kritikalität | 3 | niedrig |
 | Verknüpfungen | 3 | [Aufgabenmanagement](https://github.com/HerrFaker/sofware-engineering1/wiki/Use-Case:-Aufgabenmanagement-(1)) |
 | funktionale Anforderungen | 4 | Link erstellen <br> Link bearbeiten <br> Link folgen / Datei öffnen |
