@@ -10,6 +10,11 @@
 
 **Distribution List:** Elena Schwarzbach, Jonas Preusch, Elias Schnick, Tom Schwindl, Sonia Sinaci
 
+## Use Cases
+### 1: Aufgabenmanagement (Elena)
+### 2: Aufgabenorganisation (Sonia)
+### 3: Erinnerungen (Tom)
+### 4: Materialmanagement (Jonas)
 ## Vorlage Use Cases
 
 |Name des Use Case| 1 | Kurze Beschreibung (Nomen + Verb) |
@@ -42,9 +47,3 @@
 
 ### Fit Criterion
 - Messgröße für die Anforderung festlegen (auch wenn sie unrealistisch ist)
-
-## Use Cases
-### 1: Aufgabenmanagement (Elena)
-### 2: Aufgabenorganisation (Sonia)
-### 3: Erinnerungen (Tom)
-### 4: Materialmanagement (Jonas)
