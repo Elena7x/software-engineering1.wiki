@@ -1,6 +1,7 @@
 
 **Teilnehmer:**  
 Elena Schwarzbach, Jonas Preusch, Elias Schnick, Tom Schwindl, Sonia Sinaci 
+
 **Abwesende: **
 
 **Datum, Ort:** `Datum`, Fallenbrunnen 2 88045 Friedrichshafen
