@@ -26,6 +26,6 @@
 ## Benutzerfreundlichkeit
 Es soll schnell und einfach sein, eine Verknüpfung zu schaffen
 - #### Rationale
- TODO
+ Nutzer sollen nicht von ihrer eigentlichen Bearbeitung abelenkt werden.
 - #### Fit Criterion
- TODO
+ Automatisches Erstellen von Links bei Auswahl über ein Datei-Picker Screen. 
