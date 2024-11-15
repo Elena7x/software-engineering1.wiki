@@ -1,4 +1,4 @@
-|Name des Use Case| 1 | Anlegen und Verwalten von Aufgaben |
+|Name des Use Case| 1 | Aufgabenmanagement |
 |:-----------------|:---:|:----------------|
 | Nummer          | 1 | 1 |
 | Paket           | 2 | - |
