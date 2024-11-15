@@ -21,7 +21,7 @@
 ## Aktivitätsdiagramme
 ### typischer Ablauf
 ![Aufgabe_anlegen drawio](https://github.com/user-attachments/assets/5cddc07c-1825-4e29-8d3c-1eb22957a00e)
-# Anforderungen
+# nicht- funktionale Anforderungen
 ## Benutzerfreundlichkeit
 Die Benutzeroberfläche soll übersichtlich und schnell zu bedienen sein
 - #### Rationale
@@ -35,3 +35,29 @@ Aufgaben sollen unter keinen Umständen ungewollt verloren gehen
 Studenten müssen sich auf die Vollständigkeit ihrer angelegten Aufgaben verlassen können, um keine Deadlines zu verpassen
 - #### Fit Criterion
 Bei Verwendung der Anwendung ohne Aufgaben anzulegen oder zu löschen muss die Anzahl an Aufgaben vor und nach der Verwendung identisch sein
+
+# funktionale Anforderungen
+## Aufgaben erstellen
+neue Aufgaben sollen mit allen Datenfeldern angelegt werden können
+- #### Rationale
+Anforderung ist grundlegend für den Sinn der Anwendung
+- #### Fit Criterion
+Bei Auswahl der Funktionalität können 6 Datenfelder ausgefüllt werden
+## Aufgaben bearbeiten 
+Die Datenfelder einer bereits vorhanden Aufgabe können geändert werden
+- #### Rationale
+Die Inhalte der Datenfelder können sich mit der Zeit ändern und müssen angepasst werden können
+- #### Fit Criterion
+Bei Auswahl der Funktionalität müssen die 6 Datenfelder änderbar sein
+## Aufgaben löschen 
+Bereits vorhandene Aufgaben können mit allen Datenfeldern gelöscht werden
+- #### Rationale
+Aus Gründen der Übersichtlichkeit müssen überflüssige oder durchgeführte Aufgaben entfernt werden können
+- #### Fit Criterion
+Nach Auswahl der Funktion muss die Anzahl der Aufgaben geringer sein, als zuvor
+## Aufgaben speichern
+Aufgaben bleiben nach dem Erstellen weiter hin sichtbar
+- #### Rationale
+Aufgaben müssen über einen längeren Zeitraum einsehbar sein, auch nach schließen der Anwendung
+- #### Fit Criterion
+Nach Schließen der Anwendung muss die Anzahl der Aufgaben gleich der Anzahl vor dem Schließen sein
