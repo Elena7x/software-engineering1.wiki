@@ -7,4 +7,5 @@
   - [Use Case: Aufgabenorganisation (2)](https://github.com/HerrFaker/sofware-engineering1/wiki/Use-Case:-Aufgabenorganisation-(2))
   - [Use Case: Erinnerungen (3)](https://github.com/HerrFaker/sofware-engineering1/wiki/Use-Case:-Erinnerungen-(3))
   - [Use Case: Materialmanagement (4)](https://github.com/HerrFaker/sofware-engineering1/wiki/Use-Case:-Materialmanagement-(4))
-  - [Glossar](Glossar)
+- [Analyseklassenmodell]()
+- [Glossar](Glossar)
