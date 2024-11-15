@@ -11,7 +11,7 @@
 | Vorbedingungen | 2 | Die Anwendung ist vollständig installiert und gestartet |
 | Nachbedingungen | 2 | Aufgabe und ihre Datenfelder sind gespeichert, einsehbar und änderbar |
 | typischer Ablauf | 2 | 1. Nutzer wählt die Funktionalität "Aufgabe anlegen" <br> 2. Der Nutzer legt eine neue Aufgabe mit den zugehörigen Daten in den dafür vorgesehenen Feldern an <br> 3. Der Nutzer speichert die angelegte Aufgabe |
-| alternative Abläufe | 3 | Der Nutzer möchte seine Eingabe abbrechen und speichert die Aufgabe nicht <br> Der Nutzer möchte ein oder mehrere Datenfelder der Aufgabe ändern|
+| alternative Abläufe | 3 | Der Nutzer möchte seine Eingabe abbrechen und speichert die Aufgabe nicht <br> Der Nutzer möchte ein oder mehrere Datenfelder der Aufgabe ändern <br> der Nutzer möchte eine Aufgabe löschen|
 | Kritikalität | 3 | sehr hoch, System macht ohne Funktionalität keinen Sinn |
 | Verknüpfungen | 3 | Vorbedingung für Aufgabenorganisation (2) |
 | funktionale Anforderungen | 4 | Aufgaben erstellen <br> Aufgaben bearbeiten <br> Aufgaben löschen <br> Aufgaben speichern |
