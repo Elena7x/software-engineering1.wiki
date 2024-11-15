@@ -37,6 +37,7 @@
 | nicht-funktionale Anforderungen | 4 | konkrete nicht-funktionale Anforderungen |
 
 ## Aktivitätsdiagramme
+![Prozessablauf_uebersicht drawio](https://github.com/user-attachments/assets/68e9d0da-cf60-4187-8bbd-4fb9f1e923c5)
 
 ## Anforderungen
 ### Anforderungstext
