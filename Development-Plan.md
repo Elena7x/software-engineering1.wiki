@@ -2,7 +2,7 @@
 
 **Autor:** Sonia Sinaci <br>
 **Version:** 1.1.2 <br>
-**Prüfer:** Elena Schwarzbach, Jonas Preusch, Elias Schnick, Tom Schwindl <br>
+**Prüfer:** Elena Schwarzbach, Jonas Preusch, Elias Schnick, Tom Schwindl, Sascha Wanninger <br>
 **Change log:**  <br>
 * Hinzufügen der Aktivitätsdiagramme (15.10.2024)
 * Projektname geändert (16.10.2014) 
