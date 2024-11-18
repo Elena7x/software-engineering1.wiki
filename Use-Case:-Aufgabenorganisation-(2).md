@@ -1,3 +1,10 @@
+**Autor:** Sonia Sinaci <br>
+**Version:** 1.0.2 <br>
+**Prüfer:** Elena Schwarzbach, Jonas Preusch, Elias Schnick, Tom Schwindl <br>
+**Change log:**  <br>
+
+**Distribution List:** Elena Schwarzbach, Jonas Preusch, Elias Schnick, Tom Schwindl, Sonia Sinaci, Sascha Wanninger
+
 |Name des Use Case| 1 | Aufgabenorganisation |
 |:-----------------|:---:|:----------------|
 | Nummer          | 1 | 2 |
