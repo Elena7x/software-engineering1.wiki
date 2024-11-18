@@ -9,7 +9,7 @@
 **Change log:** 
 - 1.0.1: Prozessablauf Diagramm hinzugefügt
 
-**Distribution List:** Elena Schwarzbach, Jonas Preusch, Elias Schnick, Tom Schwindl, Sonia Sinaci
+**Distribution List:** Elena Schwarzbach, Jonas Preusch, Elias Schnick, Tom Schwindl, Sonia Sinaci, Sascha Wanninger
 
 ## Use Cases
 ![Prozessablauf_uebersicht drawio](https://github.com/user-attachments/assets/68e9d0da-cf60-4187-8bbd-4fb9f1e923c5)
