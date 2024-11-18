@@ -1,3 +1,10 @@
+**Autor:**  <br>
+**Version:** 1.0.0 <br>
+**Prüfer:** Elena Schwarzbach, Jonas Preusch, Elias Schnick, Tom Schwindl, Sascha Wanninger <br>
+**Change log:**  <br>
+
+**Distribution List:** Elena Schwarzbach, Jonas Preusch, Elias Schnick, Tom Schwindl, Sonia Sinaci, Sascha Wanninger
+
 |Name des Use Case| 1 | Verknüpfung von Aufgaben mit Materialien |
 |:-----------------|:---:|:----------------|
 | Nummer          | 1 | 4 |
