@@ -14,44 +14,45 @@
 | alternative Abläufe | 3 | Durch klicken auf einer Aufgabe bekommt man ein Menü indem man Kategorien und Dringlichkeiten anpassen oder die Aufgabe als erledigt markieren kann |
 | Kritikalität | 3 | hoch |
 | Verknüpfungen | 3 | Aufgabenmanagement (1) |
-| funktionale Anforderungen | 4 | - Status einer Aufgabe ändern <br> - Aufgaben verschiedenen Kategorien zuordnen <br> - Priorität festlegen <br> - Automatische Speicherung |
-| nicht-funktionale Anforderungen | 4 | - Die Benutzeroberfläche soll intuitiv und leicht verständlich sein. <br> - Die Reaktionszeit beim Erstellen und Bearbeiten von Aufgaben soll weniger als 1 Sekunde betragen. |
+| funktionale Anforderungen | 4 | - F.2.1 Status einer Aufgabe ändern <br> - F.2.2 Aufgaben verschiedenen Kategorien zuordnen <br> - F.2.3 Priorität festlegen <br> - F.2.4 Automatische Speicherung |
+| nicht-funktionale Anforderungen | 4 | - NF.2.1 Die Benutzeroberfläche soll intuitiv und leicht verständlich sein. <br> - NF.2.2 Die Reaktionszeit beim Erstellen und Bearbeiten von Aufgaben soll weniger als 1 Sekunde betragen. |
 
 ## Aktivitätsdiagramme
 ![Aufgabenorganisation drawio (2)](https://github.com/user-attachments/assets/931e8134-893a-447c-9c2c-d5decb1f852f)
 
 ## Anforderungen
 
-### 1. Status Ändern 
+### F.2.1. Status ändern
 #### Anforderungstext
-Der Benutzer soll den Status einer Aufgabe ändern können  
+Der Benutzer kann den Status einer Aufgabe ändern.  
 #### Rationale
 - Effizienz und Produktivität: Benutzer können ihre täglichen und langfristigen Aufgaben besser organisieren.
 #### Fit Criterion
-- Die Anwendung soll den Status "Offen", "In Bearbeitung" und "Erledigt" unterstützen.
+- Die Anwendung muss die folgenden Statuswerte unterstützen: "Offen", "In Bearbeitung", "Erledigt".
 
-### 2. Aufgaben verschiedenen Kategorien zuordnen
+### F.2.2. Aufgaben verschiedenen Kategorien zuordnen
 #### Anforderungstext
-Der Benutzer soll Aufgaben verschiedenen Kategorien zuordnen und ändern können (z. B. Arbeit, Privat, Einkäufe) wobei jede Kategorie eine andere Farbe besitzt.
-#### Rationale
-- Effizienz und Produktivität: Benutzer können ihre täglichen und langfristigen Aufgaben besser organisieren.
-- Flexibilität: da das Anpassen ermöglicht ist können Veränderungen der Kategorien oder der Dringlichkeit flexibel angepasst werden. 
-#### Fit Criterion
-- Die Anwendung soll mindestens 5 Kategorien mit verschiedener farblicher Kennzeichnung unterstützen.
-
-### 3. Priorität festlegen 
-#### Anforderungstext
-Der Benutzer soll die Priorität einer Aufgabe festlegen und ändern können
+Der Benutzer kann Aufgaben verschiedenen Kategorien zuordnen und ändern (z. B. Arbeit, Privat, Einkäufe) wobei jede Kategorie eine andere Farbe besitzt.
 #### Rationale
 - Effizienz und Produktivität: Benutzer können ihre täglichen und langfristigen Aufgaben besser organisieren.
 - Flexibilität: da das Anpassen ermöglicht ist können Veränderungen der Kategorien oder der Dringlichkeit flexibel angepasst werden. 
 #### Fit Criterion
-- Die Anwendung soll die Prioritäten Hoch, Mittel, Niedrig unterstützen.
+- Die Anwendung muss mindestens 5 Kategorien mit unterschiedlichen farblichen Kennzeichnungen unterstützen.
 
-### 4. Automatische Speicherung
+### F.2.3. Priorität festlegen 
 #### Anforderungstext
-Alle erstellten, bearbeiteten und gelöschten Aufgaben sollen automatisch gespeichert werden
+Der Benutzer kann die Priorität einer Aufgabe festlegen und ändern
+#### Rationale
+- Effizienz und Produktivität: Benutzer können ihre täglichen und langfristigen Aufgaben besser organisieren.
+- Flexibilität: da das Anpassen ermöglicht ist können Veränderungen der Kategorien oder der Dringlichkeit flexibel angepasst werden. 
+#### Fit Criterion
+- Die Anwendung muss die Prioritäten Hoch, Mittel, Niedrig unterstützen.
+
+### F.2.4. Automatische Speicherung
+#### Anforderungstext
+Alle erstellten, bearbeiteten und gelöschten Aufgaben werden automatisch gespeichert 
 #### Rationale
 - Im falle eines Fehlers sind Daten gespeichert 
 #### Fit Criterion
-
+* Alle Änderungen werden automatisch in Echtzeit gespeichert.
+* Das System muss gewehrleisten dass im Falle eines Anwendungsfehlers die Änderungen erhalten bleiben.
