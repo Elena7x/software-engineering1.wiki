@@ -1,6 +1,6 @@
 **Autor:**  <br>
 **Version:** 1.0.0 <br>
-**Prüfer:** Elena Schwarzbach, Jonas Preusch, Elias Schnick, Tom Schwindl <br>
+**Prüfer:** Elena Schwarzbach, Jonas Preusch, Elias Schnick, Tom Schwindl, Sascha Wanninger <br>
 **Change log:**  <br>
 
 **Distribution List:** Elena Schwarzbach, Jonas Preusch, Elias Schnick, Tom Schwindl, Sonia Sinaci, Sascha Wanninger
