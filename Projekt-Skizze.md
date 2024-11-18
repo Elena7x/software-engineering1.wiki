@@ -1,7 +1,7 @@
 **Autor**: Sonia Sinaci<br>
 **Datum**: Dienstag, 1. Oktober 2024<br>
 **Version**: 1.0.1<br>
-**Prüfer**: Elena Schwarzbach, Jonas Preusch, Elias Schnick, Tom Schwindl<br>
+**Prüfer**: Elena Schwarzbach, Jonas Preusch, Elias Schnick, Tom Schwindl, Sascha Wanninger <br>
 **Distrubution List**: Elena Schwarzbach, Jonas Preusch, Elias Schnick, Tom Schwindl, Sonia Sinaci, Sascha Wanninger
 
 **Changelog:**
