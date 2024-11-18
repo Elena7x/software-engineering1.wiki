@@ -11,7 +11,7 @@
 * Projektname geändert (16.10.2014) 
 * Einfügen einer Beschreibung des Vorgehensmodells Scrum (08.11.2024)
 
-**Distribution List:** Elena Schwarzbach, Jonas Preusch, Elias Schnick, Tom Schwindl, Sonia Sinaci
+**Distribution List:** Elena Schwarzbach, Jonas Preusch, Elias Schnick, Tom Schwindl, Sonia Sinaci, Sascha Wanninger
 
 ## Vorgehensmodell: Scrum 
 * flexibel und iterativ
