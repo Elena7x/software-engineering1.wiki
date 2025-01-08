@@ -13,4 +13,6 @@
 - ## Analyseklassenmodell 
 - Analyseklassenmodell mit Optimierungen
 - Sequenzdiagramme
+![SequenzDiagramm](https://github.com/user-attachments/assets/a4c80bfe-45e4-47dd-8342-3a18688d6386)
+
 - Anforderungsverfolgung
