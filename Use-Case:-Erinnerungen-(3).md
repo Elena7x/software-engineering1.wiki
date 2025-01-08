@@ -21,17 +21,25 @@
 | alternative Abläufe | 3 | 1. Der Nutzer lässt beim anlegen einer Aufgabe automatisch eine Erinnerung für das Fälligkeitsdatum dieser erstellen. <br> 2. Der Nutzer kann das erstellen einer Erinnerung, ohne diese zu speichern, abbrechen |
 | Kritikalität | 3 | sehr niedrig, die Anwendung ist ohne diese Funktion problemlos nutzbar. |
 | Verknüpfungen | 3 | Aufgabenmanagement muss vorhanden sein (1) |
-| funktionale Anforderungen | 4 | Erinnerung erstellen <br> Erinnerung löschen <br> Erinnerung bei Aufgabenerstellung automatisch erstellen |
+| funktionale Anforderungen | 4 | Erinnerung erstellen <br> Erinnerung löschen <br> (Erinnerung bei Aufgabenerstellung automatisch erstellen) |
 | nicht-funktionale Anforderungen | 4 | Intuitiv bedienbare Oberfläche |
 
 
 ## Aktivitätsdiagramme
 ### typischer Ablauf
 ![Erinnerungen drawio](https://github.com/user-attachments/assets/c00c0bd0-6a0f-44e5-9721-7584f1ce05ea)
-# Anforderungen
+# nicht-funktionale Anforderungen
 ## Intuitiv bedienbare Oberfläche
 Die Benutzeroberfläche soll auf die notwendigen Eingabefelder beschränkt sein und mit einfachen Beschriftungen Missverständnisse und Eingabefehler minimieren.
 - #### Rationale
 Erinnerungen helfen dem Nutzer dabei einen Überblick über seine Aufgaben zu behalten und müssen daher schnell und einfach zu erstellen und verwalten sein.
 - #### Fit Criterion
 Das Erstellen einer Erinnerung soll mit lediglich 2 notwendigen Eingaben abgeschlossen sein.
+# funktionale Anforderungen
+## F.3.1 Erinnerung erstellen
+- #### Rationale
+- #### Fit Criterion
+
+## F.3.2 Erinnerung löschen
+- #### Rationale
+- #### Fit Criterion
