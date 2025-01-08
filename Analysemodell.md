@@ -1,5 +1,0 @@
-- ## Grobdesign
-- Folgende Punkte sollten enthalten sein:
-  - Analyseklassenmodell mit Optimierungen
-  - Sequenzdiagramme (abgeleitet aus Aktivitätsdiagrammen)
-  - Anforderungsverfolgung
