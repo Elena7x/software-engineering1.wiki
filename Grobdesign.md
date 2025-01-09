@@ -12,9 +12,10 @@
 - Die Anwendung läuft auf Windows und Linux Systemen
 
 - ## Analyseklassenmodell 
-- Analyseklassenmodell mit Optimierungen
+- Analyseklassenmodell mit Optimierungen (Jonas Preusch)
 ![klassendiagramm_v2 drawio](https://github.com/user-attachments/assets/aa393d95-e629-4456-b812-3db4afe8d3ab)
-- Sequenzdiagramme
+- Sequenzdiagramme (Sonia Sinaci) <br>
 ![SequenzDiagramm](https://github.com/user-attachments/assets/a4c80bfe-45e4-47dd-8342-3a18688d6386)
 
-- Anforderungsverfolgung
+- Anforderungsverfolgung (Elena Schwarzbach)
+![Tracing drawio](https://github.com/user-attachments/assets/eea90195-6164-4ad3-bb10-6ecd64e35316)
