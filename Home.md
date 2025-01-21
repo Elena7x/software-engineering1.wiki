@@ -9,6 +9,7 @@
 * [Grobdesign](Grobdesign)
 
 * [Glossar](Glossar)
+- [Aufwandschätzung](Aufwandschätzung)
 
 ## Meetings
 [Vorlage](https://github.com/HerrFaker/sofware-engineering1/wiki/Meeting-Protokoll-Vorlage)
