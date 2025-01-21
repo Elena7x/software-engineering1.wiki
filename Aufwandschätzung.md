@@ -40,4 +40,4 @@
 
 **minimale Zeit:** 282h <br>
 **maximale Zeit:** 1128h <br>
-**Selbststudium (1 Semester):** 87h * 3 = 261 + ca. 35 Übungsstunden -> **296h** 
+**Selbststudium (1 Semester):** 87h * 3 = 261 + ca. 35 * 3 Übungsstunden -> **366h** 
