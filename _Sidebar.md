@@ -10,4 +10,4 @@
 - [Grobdesign](https://github.com/HerrFaker/sofware-engineering1/wiki/Grobdesign)
 - [Glossar](Glossar)
 - [Meetings](https://github.com/HerrFaker/sofware-engineering1/wiki#meetings)
-- [Aufwandschätzung] (Aufwandschätzung)
+- [Aufwandschätzung] (Aufwandschaetzung)
