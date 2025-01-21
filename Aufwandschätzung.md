@@ -11,15 +11,15 @@
 |:---------------------|:-----------------:|:-------------------|:------------------:|:--------------------------:|:------------------------:|:-----:|
 |Aufgaben erstellen    |          4        |                    |                    |                            |                          |    4  |
 |Aufgaben bearbeiten   |          3        |          3         |                    |                            |                          |   6   |
-|Aufgaben löschen      |          3        |          3         |                    |           7                |                          |  13     |
-|Aufgaben speichern    |                   |                    |                    |           7                |                          |    7   |
-|Aufgaben einsehen     |                   |          4         |          5         |                            |                          |    9   |
-|Filtern               |                   |          4         |          5         |                            |                          |    9   |
-|Erinnerung erstellen  |          3        |                    |                    |            7               |                          |    10   |
-|Erinnern              |                   |                    |          7         |                            |                          |    7   |
-|Erinnerung löschen    |          3        |          3         |                    |             7              |                          |   13    |
-|Link folgen / Datei öffnen|      3        |          3         |          5         |                            |             5            |   13    |
-|                      |                    |                 |                      |                            |                          |      91   |
+|Aufgaben löschen      |          3        |          3         |                    |           7                |                          |  13   |
+|Aufgaben speichern    |                   |                    |                    |           7                |                          |   7   |
+|Aufgaben einsehen     |                   |          4         |          5         |                            |                          |   9   |
+|Filtern               |                   |          4         |          5         |                            |                          |   9   |
+|Erinnerung erstellen  |          3        |                    |                    |            7               |                          |   10  |
+|Erinnern              |                   |                    |          7         |                            |                          |   7   |
+|Erinnerung löschen    |          3        |          3         |                    |             7              |                          |   13  |
+|Link folgen/Datei öffnen|        3        |          3         |          5         |                            |             5            |   13  |
+|                      |                   |                    |                    |                            |                          |   91  |
 ## Gewichtung
 
 | **Summe ungewichteter Function-Points:** | **91** | **individueller Kommentar**                      |
@@ -34,7 +34,11 @@
 | Logik (0-5)                                       |    3    |                             |
 | Wiederverwendbarkeit (0-5)                        |     1   |                       |
 | Datenbestandskonvertierungen (0-5)                |     1   |                             |
-| Anpassbarkeit (0-5)                               |     5   |                              |
-| **Summe der Einflussfaktoren (EF):**             | **17**  |                                                 |
-| **Faktor Einflussbewertung (FE) = EF / 100 + 0,7** | **0.87** |                                                 |
-| **Gewichtete Function-Points**                   |         | **ungewichtete Function-Points * FE =*79.17* |
+| Anpassbarkeit (0-5)                               |     4   |                              |
+| **Summe der Einflussfaktoren (EF):**             | **16**  |                                                 |
+| **Faktor Einflussbewertung (FE) = EF / 100 + 0,7** | **0.86** |                                                 |
+| **Gewichtete Function-Points**                   |         | **ungewichtete Function-Points** * FE =*78.26* |
+
+**minimale Zeit:** 313h <br>
+**maximale Zeit:** 1252h <br>
+**Selbststudium (1 Semester):** 87h * 3 = 261 + ca. 35 Übungsstunden -> **296h** 
