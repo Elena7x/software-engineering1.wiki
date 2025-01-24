@@ -22,10 +22,10 @@
 |(Dateien hochladen)   |          3        |                    |                    |           10               |                          |  (13) |
 |(Datei aufrufen)      |          3        |          3         |          5         |                            |                          |  (11) |
 |(Datei löschen)       |          3        |                    |                    |           10               |                          |  (13) |
-|                      |                   |                    |                    |                            |                          |   86  |
+|                      |                   |                    |                    |                            |                          |(86) / 42|
 ## Gewichtung
 
-| **Summe ungewichteter Function-Points:** | **86** | **individueller Kommentar**                      |
+| **Summe ungewichteter Function-Points:** | **86 / 42** | **individueller Kommentar**                      |
 |------------------------------------------|---------|--------------------------------------------------|
 | Verflechtung mit anderen Anwendungssystemen (0-5) |    0  |                          |
 | Dezentrale Daten, dezentrale Verarbeitung (0-5)   |    1   |                    |
@@ -40,7 +40,7 @@
 | Anpassbarkeit (0-5)                               |     4   |                              |
 | **Summe der Einflussfaktoren (EF):**             | **16**  |                                                 |
 | **Faktor Einflussbewertung (FE) = EF / 100 + 0,7** | **0.86** |                                                 |
-| **Gewichtete Function-Points**                   |         | **ungewichtete Function-Points** * FE =*73,96* |
+| **Gewichtete Function-Points**                   |         | **ungewichtete Function-Points** * FE =*73,96 / 36,12* |
 
 **minimale Zeit:** 295h <br>
 Gewichtete Function-Points * 10 = 739h (ohne Dokumentenmanagement und Erinnerung 361h) <br>
