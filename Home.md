@@ -1,15 +1,19 @@
 ## Projektmanagement: 
 * [Projekt Skizze](https://github.com/HerrFaker/sofware-engineering1/wiki/Projekt-Skizze )
-* [Development Plan](https://github.com/HerrFaker/sofware-engineering1/wiki/Development-Plan)
-* [Anforderungsanalyse](https://github.com/HerrFaker/sofware-engineering1/wiki/Anforderungsanalyse)
+* [Development Plan](https://github.com/HerrFaker/sofware-engineering1/wiki/Development-Plan) abgabe
+* [Anforderungsanalyse](https://github.com/HerrFaker/sofware-engineering1/wiki/Anforderungsanalyse) (Spezifikation)abgabe
   - [Use Case: Aufgabenmanagement (1)](https://github.com/HerrFaker/sofware-engineering1/wiki/Use-Case:-Aufgabenmanagement-(1))
   - [Use Case: Aufgabenorganisation (2)](https://github.com/HerrFaker/sofware-engineering1/wiki/Use-Case:-Aufgabenorganisation-(2))
   - [Use Case: Erinnerungen (3)](https://github.com/HerrFaker/sofware-engineering1/wiki/Use-Case:-Erinnerungen-(3))
   - [Use Case: Materialmanagement (4)](https://github.com/HerrFaker/sofware-engineering1/wiki/Use-Case:-Materialmanagement-(4))
 * [Grobdesign](Grobdesign)
-
+Analyse / Klassenmodell (Design) abgabe <br>
+Design: Ausführungsumgebung, Librarys, Softwarearchitektur, detailt design (design pattern etc.) Abgabe
 * [Glossar](Glossar)
-- [Aufwandschätzung](Aufwandschätzung)
+- [Aufwandschätzung](Aufwandschätzung) Abgabe
+- software Verificationdoku Abgabe
+- software quality ensurance (Metriken, Testabdeckung, statische Codeanalyse) Abgabe <br>
+SDP, Anforderungsanalyse / Spezifikation, Design, Aufwandschätzung, SE Verifikation, Software quality -> 6 Dokumente abgeben
 
 ## Meetings
 [Vorlage](https://github.com/HerrFaker/sofware-engineering1/wiki/Meeting-Protokoll-Vorlage)
