@@ -8,7 +8,9 @@
   - [Use Case: Erinnerungen (3)](https://github.com/HerrFaker/sofware-engineering1/wiki/Use-Case:-Erinnerungen-(3))
   - [Use Case: Materialmanagement (4)](https://github.com/HerrFaker/sofware-engineering1/wiki/Use-Case:-Materialmanagement-(4))
 - [Grobdesign](https://github.com/HerrFaker/sofware-engineering1/wiki/Grobdesign)
+- [Aufwandschätzung](Aufwandschätzung)
+- [Software Verification Plan](Software-Verification-Plan)
+- [Software Quality Assurance Plan](Software-Quality-Assurance-Plan)
 - [Glossar](Glossar)
 - [Meetings](https://github.com/HerrFaker/sofware-engineering1/wiki#meetings)
-- [Aufwandschätzung](Aufwandschätzung)
 
