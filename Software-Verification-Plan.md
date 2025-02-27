@@ -20,8 +20,7 @@ Die Verifikation umfasst Tests, Code-Inspektionen und eine Nachverfolgbarkeit de
 
 ## 2. Anwendungsbereich  
 Die Software StudyMaster ist eine Python-Anwendung zur Verwaltung von Termineinträgen.  
-Nutzer können Termine hinzufügen, bearbeiten und löschen.  
-Die Anwendung stellt sicher, dass keine Terminüberschneidungen auftreten und Benachrichtigungen rechtzeitig versendet werden.  
+Nutzer können Termine hinzufügen, bearbeiten und löschen.   
 
 ---
 
