@@ -11,7 +11,7 @@
   - [Detaildesign -ToDo](Detaildesign)
 * [Glossar](Glossar)
 - [Aufwandschätzung -ToUpdate](Aufwandschätzung)
-- [Software Verification Plan -ToDo](Software-Verification-Plan)
+- [Software Verification Plan](Software-Verification-Plan)
 - [Software Quality Assurance Plan -ToDo](Software-Quality-Assurance-Plan) (Metriken, Testabdeckung, statische Codeanalyse) Abgabe <br>
 SDP, Anforderungsanalyse / Spezifikation, Design, Aufwandschätzung, SE Verifikation, Software quality -> 6 Dokumente abgeben
 
