@@ -39,8 +39,8 @@ Um die Softwarequalität zu gewährleisten, werden folgende Methoden angewendet:
 Die Tests werden unter folgenden Bedingungen durchgeführt:  
 
 - **Hardware:** Standard-Laptop mit mindestens 4 GB RAM  
-- **Betriebssystem:** Windows 10/11, macOS, Linux  
-- **Software:** Python 3.10+, pytest für Unit-Tests, SQLite als Datenbank  
+- **Betriebssystem:** Windows 10/11, Linux  
+- **Software:** Python 3.10+, pytest für Unit-Tests 
 
 ---
 
@@ -60,9 +60,9 @@ Die Tests werden unter folgenden Bedingungen durchgeführt:
 
 | **Person**         | **Rolle**         | **Aufgabe**                                 |
 |-------------------|-----------------|--------------------------------------------|
-| Elena Schwarzbach | Entwickler      | Implementierung und Unit-Tests           |
+| Elena Schwarzbach | Entwickler      | Implementierung und Unit-Tests, Manuelle Tests und Testdokumentation           |
 | Jonas Preusch    | Entwickler      | Integrationstests und Code-Review        |
-| Sonia Sinaci     | Prüferin        | Manuelle Tests und Testdokumentation     |
+| Sonia Sinaci     | Entwickler        | Implementierung und Unit-Tests, Manuelle Tests und Testdokumentation     |
 | Sascha Wanninger | Prüfer          | End-to-End-Tests und Abnahmetests        |
 
 ---
