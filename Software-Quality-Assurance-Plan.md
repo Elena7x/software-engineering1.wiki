@@ -31,11 +31,11 @@ Er betrifft alle Teammitglieder, die an der Entwicklung, Verifikation und Freiga
 ## 3. Qualitätsziele  
 Die folgenden Qualitätsziele werden verfolgt:  
 
-✅ **Funktionale Korrektheit** – Die Software erfüllt die definierten Anforderungen fehlerfrei.  
-✅ **Stabilität und Performance** – Das System läuft ohne Abstürze und mit akzeptabler Reaktionszeit.  
-✅ **Benutzerfreundlichkeit** – Eine intuitive Benutzeroberfläche und klare Fehlermeldungen.  
-✅ **Sicherheit** – Schutz vor Datenverlust.  
-✅ **Wartbarkeit** – Der Code ist verständlich und gut dokumentiert.  
+ - **Funktionale Korrektheit** – Die Software erfüllt die definierten Anforderungen fehlerfrei.  
+ - **Stabilität und Performance** – Das System läuft ohne Abstürze und mit akzeptabler Reaktionszeit.  
+ - **Benutzerfreundlichkeit** – Eine intuitive Benutzeroberfläche und klare Fehlermeldungen.  
+ - **Sicherheit** – Schutz vor Datenverlust.  
+ - **Wartbarkeit** – Der Code ist verständlich und gut dokumentiert.  
 
 ---
 
