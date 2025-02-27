@@ -71,12 +71,12 @@ Die Tests werden unter folgenden Bedingungen durchgeführt:
 
 | **Datum**     | **Meilenstein**                               |
 |-------------|----------------------------------------------|
-| 01.03.2025  | Abschluss der Implementierung der Basisfunktionen |
-| 05.03.2025  | Durchführung der Unit-Tests                      |
-| 08.03.2025  | Code-Review durch Prüfer                         |
-| 12.03.2025  | Durchführung der Integrationstests               |
-| 15.03.2025  | System- und Benutzerakzeptanztests               |
-| 18.03.2025  | Abschluss der Verifikation und Freigabe         |
+| xx.03.2025  | Abschluss der Implementierung der Basisfunktionen |
+| xx.03.2025  | Durchführung der Unit-Tests                      |
+| xx.03.2025  | Code-Review durch Prüfer                         |
+| xx.03.2025  | Durchführung der Integrationstests               |
+| xx.03.2025  | System- und Benutzerakzeptanztests               |
+| xx.03.2025  | Abschluss der Verifikation und Freigabe         |
 
 ---
 
@@ -87,4 +87,3 @@ Die Tests werden unter folgenden Bedingungen durchgeführt:
 
 ---
 
-🚀 **StudyMaster – Qualität durch strukturierte Verifikation!**
