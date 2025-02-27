@@ -46,7 +46,7 @@ Die folgenden Qualitätsziele werden verfolgt:
 |-------------------|-----------------|------------------------------------------------|
 | Elena Schwarzbach | Entwickler      | Implementierung und Unit-Tests, Überprüfung der Einhaltung von Standards                  |
 | Jonas Preusch    | Entwickler      | Integrationstests und Code-Review              |
-| Sonia Sinaci     | Qualitätssicherung | Implementierung und Unit-Tests, Überprüfung der Einhaltung von Standards       |
+| Sonia Sinaci     | Entwickler | Implementierung und Unit-Tests, Überprüfung der Einhaltung von Standards       |
 | Sascha Wanninger | Test-Manager    | Durchführung der Tests             |
 
 ---
