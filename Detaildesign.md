@@ -24,7 +24,7 @@ UML-Klassendiagramme <br>
 - ListView <br>
 
 Sequenzdiagramme für <br> 
-Erstellen einer Aufgabe (User → View → Controller → Model → Speichern → UI aktualisiert)
+Erstellen einer Aufgabe (User → View → Controller → Model → Speichern → UI aktualisiert) <br>
 Löschen einer Aufgabe (User → View → Controller → Model → Entfernen → UI aktualisiert) <br>
 Bearbeiten einer Aufgabe (User → View → Controller → Model → Änderungen speichern) <br>
 Filtern oder Sortieren von Aufgaben (User → View → Controller → Model → UI aktualisiert) <br>
