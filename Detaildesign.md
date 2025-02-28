@@ -27,8 +27,7 @@ Sequenzdiagramme für <br>
 Erstellen einer Aufgabe (User → View → Controller → Model → Speichern → UI aktualisiert) <br>
 Löschen einer Aufgabe (User → View → Controller → Model → Entfernen → UI aktualisiert) <br>
 Bearbeiten einer Aufgabe (User → View → Controller → Model → Änderungen speichern) <br>
-Filtern oder Sortieren von Aufgaben (User → View → Controller → Model → UI aktualisiert) <br>
-Speichern & Laden von Daten (z. B. App-Start → Daten aus JSON/SQLite laden → View aktualisieren)
+(Filtern oder Sortieren von Aufgaben (User → View → Controller → Model → UI aktualisiert))
 
 Komponentenübersicht <br>
 Hauptkomponenten der Anwendung <br>
