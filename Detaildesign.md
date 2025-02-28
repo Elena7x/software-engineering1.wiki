@@ -13,30 +13,33 @@
 - Model.py: Enthält die Logik der Anwendungsmöglichkeiten
 - View.py: Erstellt und Updated die jeweiligen Ansichten und Listen der Aufgaben
 ### Diagramme: 
-- UML-Klassendiagramme zu AppContoller, Task, StudymasterPlaner, StudymasterPlannerView, CalendarView und ListView
-- Sequenzdiagramme für <br> Erstellen einer Aufgabe (User → View → Controller → Model → Speichern → UI aktualisiert)
+UML-Klassendiagramme <br>
+- Task <br>
+![Task](https://github.com/user-attachments/assets/9798ff9b-be20-4b4e-b780-2143817142c7) <br>
+- StudymasterPlaner <br> 
+![StudyMasterPlanner](https://github.com/user-attachments/assets/98917eab-153b-4d87-868e-d7b581d123b6) <br>
+- StudymasterPlannerView <br> 
+- CalendarView <br>  
+- AppContoller <br> 
+- ListView <br>
+
+Sequenzdiagramme für <br> 
+Erstellen einer Aufgabe (User → View → Controller → Model → Speichern → UI aktualisiert)
 Löschen einer Aufgabe (User → View → Controller → Model → Entfernen → UI aktualisiert) <br>
 Bearbeiten einer Aufgabe (User → View → Controller → Model → Änderungen speichern) <br>
 Filtern oder Sortieren von Aufgaben (User → View → Controller → Model → UI aktualisiert) <br>
 Speichern & Laden von Daten (z. B. App-Start → Daten aus JSON/SQLite laden → View aktualisieren)
-- Komponentenübersicht <br>
-Was gehört in eine Komponentenübersicht?
-Hauptkomponenten der Anwendung
 
-In deinem Fall sind das:
-model.py (Datenverwaltung)
-view.py (Benutzeroberfläche mit Tkinter)
-controller.py (Steuerlogik zwischen View und Model)
+Komponentenübersicht <br>
+Hauptkomponenten der Anwendung <br>
+model.py (Datenverwaltung) <br>
+view.py (Benutzeroberfläche mit Tkinter) <br>
+controller.py (Steuerlogik zwischen View und Model) <br>
 main.py (Startpunkt der Anwendung)
-Kommunikation zwischen den Komponenten
 
-Welche Dateien interagieren miteinander?
-Welche Daten werden zwischen ihnen ausgetauscht?
-Datenfluss innerhalb des Systems
-
-Beispiel:
-View sendet Nutzeraktionen an Controller
-Controller verarbeitet diese und ruft Model-Funktionen auf
+Kommunikation zwischen den Komponenten <br>
+View sendet Nutzeraktionen an Controller <br>
+Controller verarbeitet diese und ruft Model-Funktionen auf <br>
 Model speichert Daten und gibt Änderungen zurück an View
 
 ## Detaillierte Beschreibung der Module
