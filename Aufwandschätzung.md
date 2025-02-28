@@ -43,6 +43,8 @@
 | **Gewichtete Function-Points**                   |         | **ungewichtete Function-Points** * FE =*73,96 / 36,12* |
 
 **minimale Zeit:** 295h <br>
-Gewichtete Function-Points * 10 = 739h (ohne Dokumentenmanagement und Erinnerung 361h) <br>
+Gewichtete Function-Points * 8 = 288h --> 206h ohne Filter <br>
 **maximale Zeit:** 1183h <br>
-**Selbststudium (1 Semester):** 87h * 3 = 261 + ca. 35 * 3 Übungsstunden -> **366h** 
+**Selbststudium (1 Semester):** 87h * 3 = 261 + ca. 35 * 3 Übungsstunden -> **366h**  <br>
+Update:
+144h pro Person damit alles fertig wird --> 103h ohne Filter
