@@ -8,10 +8,10 @@
 
 ## Übersicht der Systemarchitektur (oder eigenes Architectural Design Document)
 ### Beschreibung der Hauptmodule und ihrer Interaktionen
-- Model.py
-- View.py
-- Controller.py
-- main.py
+- main.py: Startet das Programm, indem es AppController von controller.py aufruft
+- Controller.py: Ruft bei Nutzeraktionen die jeweiligen Funktionen aus View.py und Model.py auf
+- Model.py: Enthält die Logik der Anwendungsmöglichkeiten
+- View.py: Erstellt und Updated die jeweiligen Ansichten und Listen der Aufgaben
 ### Diagramme: 
 - UML-Klassendiagramme zu AppContoller, Task, StudymasterPlaner, StudymasterPlannerView, CalendarView und ListView
 - Sequenzdiagramme für <br> Erstellen einer Aufgabe (User → View → Controller → Model → Speichern → UI aktualisiert)
