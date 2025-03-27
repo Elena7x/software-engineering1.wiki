@@ -49,7 +49,7 @@ Autor: Elena Schwarzbach
 
 ## Rollen 
  
-### Productowner: Jonas Preusch
+### Productowner: Jonas Preusch ab Januar Elena Schwarzbach
 
 * Bedarfsermittlung 
 * Priorisierungen Festlegen 
@@ -63,7 +63,7 @@ Autor: Elena Schwarzbach
 * (Scrum) Meetings Planen und Optimieren 
 * Meeting Protokoll erstellen 
  
-### Entwicklungsteam:  Elena Schwarzbach, Jonas Preusch, Elias Schnick, Tom Schwindl, Sonia Sinaci --> ab Januar nur Elena Schwarzbach und Sonia Sinaci
+### Entwicklungsteam:  Elena Schwarzbach, Jonas Preusch, Elias Schnick, Tom Schwindl, Sonia Sinaci ab Januar nur Elena Schwarzbach und Sonia Sinaci
 * Arbeitsaufgaben definieren 
 * Qualität sicherstellen 
 * Aufwände Schätzen 
@@ -77,6 +77,11 @@ Autor: Elena Schwarzbach
 * Projekt Skizze
 * Meeting Protokolle 
 * Requirements 
-* User Manual 
+* User Manual
+* Design
+* Glossar
+* Aufwandschätzung
+* Software Verification Plan
+* Software Quality Assurance Plan 
 
  
