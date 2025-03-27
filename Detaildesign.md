@@ -29,7 +29,7 @@ Löschen einer Aufgabe (User → View → Controller → Model → Entfernen →
 Bearbeiten einer Aufgabe (User → View → Controller → Model → Änderungen speichern) <br>
 (Filtern oder Sortieren von Aufgaben (User → View → Controller → Model → UI aktualisiert))
 
-Komponentenübersicht <br>
+Komponentenübersicht- toDO <br>
 Hauptkomponenten der Anwendung <br>
 model.py (Datenverwaltung) <br>
 view.py (Benutzeroberfläche mit Tkinter) <br>
@@ -41,13 +41,13 @@ View sendet Nutzeraktionen an Controller <br>
 Controller verarbeitet diese und ruft Model-Funktionen auf <br>
 Model speichert Daten und gibt Änderungen zurück an View
 
-## Detaillierte Beschreibung der Module
+## Detaillierte Beschreibung der Module ToDo für jedes Modul
 * Funktionen: Aufgaben und Verantwortlichkeiten jedes Moduls
 * Schnittstellen: Eingaben, Aufgaben und Interaktionen mit anderen Modulen
 * Datenmodelle: Definition von Datenstrukturen und Datenbanken
-## Technische Spezifikation
+## Technische Spezifikation ToDo Tkinter, Json als Datenbank...
 * Auswahl von Technologien, Frameworks und Tools
 * Beschreibung der Algorithmen, die implementiert werden
-## Qualitäts- und Sicherheitsaspekte
+## Qualitäts- und Sicherheitsaspekte --> Unit tests siehe SVP
 * Maßnahmen zur Erreichung von Performance- und Sicherheitszielen
 * Testkonzepte für jedes Modul
