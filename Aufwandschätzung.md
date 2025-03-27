@@ -47,4 +47,5 @@ Gewichtete Function-Points * 8 = 288h --> 206h ohne Filter <br>
 **maximale Zeit:** 1183h <br>
 **Selbststudium (1 Semester):** 87h * 3 = 261 + ca. 35 * 3 Übungsstunden -> **366h**  <br>
 Update:
-144h pro Person damit alles fertig wird --> 103h ohne Filter
+144h pro Person damit alles fertig wird --> 103h ohne Filter <br>
+neu berechnen --> zu wenig Zeit --> Grundfunktionen
