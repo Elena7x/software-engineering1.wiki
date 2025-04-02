@@ -1,6 +1,6 @@
 # Software Verification Plan – StudyMaster
 
-**Autor:** Elena Schwarzbach, Sonia Sinaci  
+**Autor:** Team  
 **Version:** 1.0.0  
 **Prüfer:** Jonas Preusch, Sascha Wanninger  
 **Change log:**  
