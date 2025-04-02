@@ -1,6 +1,6 @@
 # -StudyMaster
 
-**Autor:** Elena Schwarzbach <br>
+**Autor:** Team <br>
 **Version:** 1.2.0 <br>
 **Prüfer:** Sonia Sinaci, Jonas Preusch, Sascha Wanninger <br>
 **Change log:** 
