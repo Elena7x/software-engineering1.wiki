@@ -14,12 +14,14 @@
 - View.py: Erstellt und Updated die jeweiligen Ansichten und Listen der Aufgaben
 ### Diagramme: 
 UML-Klassendiagramme <br>
-
+![UML-Diagramme drawio](https://github.com/user-attachments/assets/e5c11846-268b-4680-9362-833d5b6f654d)
 Sequenzdiagramme für <br> 
-Erstellen einer Aufgabe (User → View → Controller → Model → Speichern → UI aktualisiert) <br>
-Löschen einer Aufgabe (User → View → Controller → Model → Entfernen → UI aktualisiert) <br>
-Bearbeiten einer Aufgabe (User → View → Controller → Model → Änderungen speichern) <br>
-(Filtern oder Sortieren von Aufgaben (User → View → Controller → Model → UI aktualisiert))
+Erstellen einer Aufgabe  <br>
+Löschen einer Aufgabe  <br>
+![sequenzdiagramm_AufgabeLöschen](https://github.com/user-attachments/assets/a4550217-0462-494e-948d-0ade5849f3cd)
+
+Bearbeiten einer Aufgabe  <br>
+
 
 Komponentenübersicht- toDO <br>
 Hauptkomponenten der Anwendung <br>
