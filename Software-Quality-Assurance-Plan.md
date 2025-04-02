@@ -1,7 +1,7 @@
 **Autor:** Sonia Sinaci 
 
 **Version:** 1.0.0  
-**Prüfer:** Elena Schwarzbach, Jonas Preusch, Sascha Wanninger  
+**Prüfer:** Elena Schwarzbach, Sascha Wanninger  
 **Change log:**  
 - 27.02.2025 – Erste Version erstellt  
 - 28.02.2025 – Ergänzung der Qualitätssicherungsmaßnahmen  
