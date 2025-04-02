@@ -1,6 +1,6 @@
 # -StudyMaster
 
-**Autor:** Elena Schwarzbach
+**Autor:** Team
 
 **Version:** 1.0.1
 
