@@ -1,9 +1,9 @@
 
 **Teilnehmer:**  
-Elena Schwarzbach, Sonia Sinaci 
+Elena Schwarzbach, Sonia Sinaci, Jonas Preusch
 
 **Abwesende:**  
-Jonas Preusch, Elias Schnick, Tom Schwindl
+Elias Schnick, Tom Schwindl
 
 **Datum, Ort:** `06.12.2024`, Fallenbrunnen 2 88045 Friedrichshafen
  
@@ -24,12 +24,12 @@ Jonas Preusch, Elias Schnick, Tom Schwindl
 
 ## Ergebnisse des Meetings:
 * Sonia Vollendet Grobdesign 
-* Elena bearbeitet die Aufwandsschätzung und Erstellt Detail Design 
+* Elena und Jonas bearbeiten die Aufwandsschätzung und Erstellen Detail Design 
 * In Zukunft werden wir aufgrund der Fehlenden Mitglieder nicht mehr so viele Meetings brauchen und werden uns 1x Pro Monat Treffen um Ergebnisse offiziell zu prüfen 
 
 ## Aktionen (Aufgaben bis zum nächsten mal):
 * Sonia Vollendet Grobdesign 
-* Elena Erstellt Detail Design 
+* Elena und Jonas bearbeiten die Aufwandsschätzung und Erstellen Detail Design 
 
 ## Leitfragen: 
  * Was habe ich seit dem letzten Scrum Meeting bearbeitet?
