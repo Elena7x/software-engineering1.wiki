@@ -2,7 +2,7 @@
 
 **Autor:** Team  
 **Version:** 1.0.0  
-**Prüfer:** Jonas Preusch, Sascha Wanninger  
+**Prüfer:** Sascha Wanninger  
 **Change log:**  
 - 27.02.2025 – Erste Version erstellt  
 - 28.02.2025 – Ergänzung der Testfälle und Verifikationsstrategie  
