@@ -34,9 +34,22 @@ Controller verarbeitet diese und ruft Model-Funktionen auf <br>
 Model speichert Daten und gibt Änderungen zurück an View
 
 ## Detaillierte Beschreibung der Module ToDo für jedes Modul
-* Funktionen: Aufgaben und Verantwortlichkeiten jedes Moduls
-* Schnittstellen: Eingaben, Aufgaben und Interaktionen mit anderen Modulen
-* Datenmodelle: Definition von Datenstrukturen und Datenbanken
+### model.py
+* Funktionen: Verwaltet Aufgaben: erstellen, löschen, bearbeiten, laden & speichern
+* Schnittstellen: Die Funktionen werden vom Controller aufgerufen
+* Datenmodelle: Task-Objekt, self.task als Liste, Speicherung der Aufgaben in "tasks.json"
+### view.py
+* Funktionen: Erstellt UI: Eingabemaske, Kalenderansicht, Aufgabenliste und Meldungen
+* Schnittstellen: Übergibt Inhalte der Eingabemaske an den Controller, erhält die aktuellen Aufgaben vom Controller
+* Datenmodelle: Verwendet die Eingabedaten aus den Entry-Feldern und übergibt sie als Dictionary
+### controller.py
+* Funktionen: Verbindung zwischen Model und View
+* Schnittstellen: Wird von der View aufgerufen und nutzt Model, um die Aufgaben zu verwalten
+* Datenmodelle: Empfängt und übergibt ein Dictionary mit allen Aufgaben
+### main.py
+* Funktionen: Initialisiert die Anwendung
+* Schnittstellen: Bindet Controller und View zusammen und startet den Tkinter-Loop
+
 ## Technische Spezifikation ToDo Tkinter, Json als Datenbank...
 * Auswahl von Technologien, Frameworks und Tools
 * Beschreibung der Algorithmen, die implementiert werden
