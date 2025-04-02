@@ -14,14 +14,6 @@
 - View.py: Erstellt und Updated die jeweiligen Ansichten und Listen der Aufgaben
 ### Diagramme: 
 UML-Klassendiagramme <br>
-- Task <br>
-![Task](https://github.com/user-attachments/assets/9798ff9b-be20-4b4e-b780-2143817142c7) <br>
-- StudymasterPlaner <br> 
-![StudyMasterPlanner](https://github.com/user-attachments/assets/98917eab-153b-4d87-868e-d7b581d123b6) <br>
-- StudymasterPlannerView <br> 
-- CalendarView <br>  
-- AppContoller <br> 
-- ListView <br>
 
 Sequenzdiagramme für <br> 
 Erstellen einer Aufgabe (User → View → Controller → Model → Speichern → UI aktualisiert) <br>
