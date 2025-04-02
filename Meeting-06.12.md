@@ -15,7 +15,8 @@ Jonas Preusch, Elias Schnick, Tom Schwindl
 * Neuorientierung der Gruppe 
 
 ## Diskussionspunkte: 
-* Verlust der Gruppenmitgleider 
+* Verlust der Gruppenmitgleider
+* Aufwandsschätzung bearbeiten 
 * Design 
 
 ## Protokoll: 
@@ -23,7 +24,7 @@ Jonas Preusch, Elias Schnick, Tom Schwindl
 
 ## Ergebnisse des Meetings:
 * Sonia Vollendet Grobdesign 
-* Elena Erstellt Detail Design 
+* Elena bearbeitet die Aufwandsschätzung und Erstellt Detail Design 
 * In Zukunft werden wir aufgrund der Fehlenden Mitglieder nicht mehr so viele Meetings brauchen und werden uns 1x Pro Monat Treffen um Ergebnisse offiziell zu prüfen 
 
 ## Aktionen (Aufgaben bis zum nächsten mal):
