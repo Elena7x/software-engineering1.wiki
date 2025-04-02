@@ -23,7 +23,7 @@ SDP, Anforderungsanalyse / Spezifikation, Design, Aufwandschätzung, SE Verifika
 * [11.11 Meeting ](https://github.com/HerrFaker/sofware-engineering1/wiki/%E2%80%9011.11-Meeting)
 * [15.11 Meeting](https://github.com/HerrFaker/sofware-engineering1/wiki/%E2%80%9015.11-%E2%80%90-Meeting)
 * [15.11 Review Meeting](https://github.com/HerrFaker/sofware-engineering1/wiki/%E2%80%9015.11.-Review-Meeting)
-* [06.12 Meeting]()
+* [06.12 Meeting](https://github.com/Elena7x/software-engineering1/wiki/Meeting-06.12)
 * [xx.01 Meeting]()
 * [xx.02 Meeting]()
 * [xx.03 Meeting]()
