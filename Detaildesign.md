@@ -40,8 +40,14 @@ Bearbeiten einer Aufgabe  <br>
 * Schnittstellen: Bindet Controller und View zusammen und startet den Tkinter-Loop
 
 ## Technische Spezifikation ToDo Tkinter, Json als Datenbank...
-* Auswahl von Technologien, Frameworks und Tools
-* Beschreibung der Algorithmen, die implementiert werden
-## Qualitäts- und Sicherheitsaspekte --> Unit tests siehe SVP
-* Maßnahmen zur Erreichung von Performance- und Sicherheitszielen
-* Testkonzepte für jedes Modul
+Für die Umsetzung der Anwendung wurde Python in Kombination mit dem GUI-Framework Tkinter verwendet. Zur persistenten Datenspeicherung kommt eine lokale JSON-Datei zum Einsatz. Diese Lösung ermöglicht eine einfache, dateibasierte Speicherung ohne den Einsatz externer Datenbanken. Die Anwendung ist in die Module main.py, controller.py, model.py und view.py unterteilt.
+
+Die wichtigsten Algorithmen betreffen:
+* die Verwaltung von Aufgabenobjekten (Erstellung, Bearbeitung, Löschung),
+* das Speichern und Laden der Daten aus der JSON-Datei,
+## Qualitäts- und Sicherheitsaspekte
+Um eine hohe Codequalität sicherzustellen, werden für alle Module Unit Tests durchgeführt (siehe Software-Verifikationsplan, SVP). Dies stellt sicher, dass alle Funktionen erwartungsgemäß arbeiten und Änderungen keinen unbeabsichtigten Nebeneffekt haben. <br>
+Zur Erreichung von Performance- und Sicherheitszielen werden folgende Maßnahmen umgesetzt:
+* Validierung aller wichtigen Nutzereingaben vor dem Speichern
+* effiziente Datenverarbeitung durch gezielten Zugriff auf die JSON-Datenstruktur.
+
