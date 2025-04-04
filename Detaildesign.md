@@ -24,7 +24,7 @@ Löschen einer Aufgabe  <br>
 
 Bearbeiten einer Aufgabe  <br>
 
-## Detaillierte Beschreibung der Module ToDo für jedes Modul
+## Detaillierte Beschreibung der Module 
 ### model.py
 * Funktionen: Verwaltet Aufgaben: erstellen, löschen, bearbeiten, laden & speichern
 * Schnittstellen: Die Funktionen werden vom Controller aufgerufen
