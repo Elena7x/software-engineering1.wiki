@@ -6,7 +6,7 @@
 **Distribution List:** Elena Schwarzbach, Jonas Preusch, Elias Schnick, Tom Schwindl, Sonia Sinaci, Sascha Wanninger
 
 |Name des Use Case| 1 | Aufgabenmanagement |
-|:-----------------|:---:|:----------------|
+|-----------------|---|----------------|
 | Nummer          | 1 | 1 |
 | Paket           | 2 | - |
 | Autor           | 1 | Elena Schwarzbach |
