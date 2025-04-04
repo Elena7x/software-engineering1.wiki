@@ -22,19 +22,6 @@ Löschen einer Aufgabe  <br>
 
 Bearbeiten einer Aufgabe  <br>
 
-
-Komponentenübersicht- toDO <br>
-Hauptkomponenten der Anwendung <br>
-model.py (Datenverwaltung) <br>
-view.py (Benutzeroberfläche mit Tkinter) <br>
-controller.py (Steuerlogik zwischen View und Model) <br>
-main.py (Startpunkt der Anwendung)
-
-Kommunikation zwischen den Komponenten <br>
-View sendet Nutzeraktionen an Controller <br>
-Controller verarbeitet diese und ruft Model-Funktionen auf <br>
-Model speichert Daten und gibt Änderungen zurück an View
-
 ## Detaillierte Beschreibung der Module ToDo für jedes Modul
 ### model.py
 * Funktionen: Verwaltet Aufgaben: erstellen, löschen, bearbeiten, laden & speichern
