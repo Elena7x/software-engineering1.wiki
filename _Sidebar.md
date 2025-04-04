@@ -9,7 +9,7 @@
   - [Use Case: Materialmanagement (4)](https://github.com/HerrFaker/sofware-engineering1/wiki/Use-Case:-Materialmanagement-(4))
 * [Design](Design)  
   - [Grobdesign](Grobdesign)
-  - [Detaildesign -ToDo](Detaildesign)
+  - [Detaildesign](Detaildesign)
 - [Aufwandschätzung](Aufwandschätzung)
 - [Software Verification Plan](Software-Verification-Plan)
 - [Software Quality Assurance Plan](Software-Quality-Assurance-Plan)
