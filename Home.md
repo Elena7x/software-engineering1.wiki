@@ -1,19 +1,18 @@
 ## Projektmanagement: 
 * [Projekt Skizze](https://github.com/HerrFaker/sofware-engineering1/wiki/Projekt-Skizze )
 * [Development Plan](https://github.com/HerrFaker/sofware-engineering1/wiki/Development-Plan)
-* [Anforderungsanalyse](https://github.com/HerrFaker/sofware-engineering1/wiki/Anforderungsanalyse) (Spezifikation)
+* [Anforderungsanalyse](https://github.com/HerrFaker/sofware-engineering1/wiki/Anforderungsanalyse)
   - [Use Case: Aufgabenmanagement (1)](https://github.com/HerrFaker/sofware-engineering1/wiki/Use-Case:-Aufgabenmanagement-(1))
   - [Use Case: Aufgabenorganisation (2)](https://github.com/HerrFaker/sofware-engineering1/wiki/Use-Case:-Aufgabenorganisation-(2))
   - [Use Case: Erinnerungen (3)](https://github.com/HerrFaker/sofware-engineering1/wiki/Use-Case:-Erinnerungen-(3))
   - [Use Case: Materialmanagement (4)](https://github.com/HerrFaker/sofware-engineering1/wiki/Use-Case:-Materialmanagement-(4))
 * [Design](Design)  
   - [Grobdesign](Grobdesign)
-  - [Detaildesign -ToDo](Detaildesign)
+  - [Detaildesign](Detaildesign)
 * [Glossar](Glossar)
-- [Aufwandschätzung -ToUpdate](Aufwandschätzung)
+- [Aufwandschätzung](Aufwandschätzung)
 - [Software Verification Plan](Software-Verification-Plan)
-- [Software Quality Assurance Plan -ToDo](Software-Quality-Assurance-Plan) (Metriken, Testabdeckung, statische Codeanalyse) Abgabe <br>
-SDP, Anforderungsanalyse / Spezifikation, Design, Aufwandschätzung, SE Verifikation, Software quality -> 6 Dokumente abgeben
+- [Software Quality Assurance Plan](Software-Quality-Assurance-Plan) 
 
 ## Meetings
 [Vorlage](https://github.com/HerrFaker/sofware-engineering1/wiki/Meeting-Protokoll-Vorlage)
