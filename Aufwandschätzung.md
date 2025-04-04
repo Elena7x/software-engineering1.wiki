@@ -26,7 +26,7 @@
 |                      |                   |                    |                    |                            |                          |  (86) |
 ## Gewichtung
 
-| **Summe ungewichteter Function-Points:** | **86 ** | **individueller Kommentar**                      |
+| **Summe ungewichteter Function-Points:** | **86** | **individueller Kommentar**                      |
 |------------------------------------------|---------|--------------------------------------------------|
 | Verflechtung mit anderen Anwendungssystemen (0-5) |    0  |                          |
 | Dezentrale Daten, dezentrale Verarbeitung (0-5)   |    1   |                    |
