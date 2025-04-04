@@ -1,9 +1,11 @@
 # -StudyMaster
 
 **Autor:** Elena Schwarzbach <br>
-**Version:** 1.0.0 <br>
-**Prüfer:** Sonia Sinaci, Jonas Preusch, Sascha Wanninger <br>
+**Version:** 1.0.1 <br>
+**Prüfer:** Sonia Sinaci, Sascha Wanninger <br>
 **Change log:**  <br>
+* Hinzufügen von "Technische Spezifikation" und "Qualitäts- und Sicherheitsaspekte" (04.04.2025) <br>
+
 **Distribution List:** Elena Schwarzbach, Jonas Preusch,  Sonia Sinaci, Sascha Wanninger <br>
 
 ## Übersicht der Systemarchitektur (oder eigenes Architectural Design Document)
@@ -39,7 +41,7 @@ Bearbeiten einer Aufgabe  <br>
 * Funktionen: Initialisiert die Anwendung
 * Schnittstellen: Bindet Controller und View zusammen und startet den Tkinter-Loop
 
-## Technische Spezifikation ToDo Tkinter, Json als Datenbank...
+## Technische Spezifikation 
 Für die Umsetzung der Anwendung wurde Python in Kombination mit dem GUI-Framework Tkinter verwendet. Zur persistenten Datenspeicherung kommt eine lokale JSON-Datei zum Einsatz. Diese Lösung ermöglicht eine einfache, dateibasierte Speicherung ohne den Einsatz externer Datenbanken. Die Anwendung ist in die Module main.py, controller.py, model.py und view.py unterteilt.
 
 Die wichtigsten Algorithmen betreffen:
